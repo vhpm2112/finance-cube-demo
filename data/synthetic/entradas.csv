@@ -1,0 +1,24 @@
+id,data,competencia,competencia_data,tipo,fonte,descricao,valor_bruto,descontos,valor_liquido,recorrente,conta_destino,fonte_dado
+1,2025-01-05,2025-01,2025-01-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,8600.00,1401.80,7198.20,1,Conta principal fictícia,Gerador sintético
+2,2025-01-15,2025-01,2025-01-01,Férias,Empresa Horizonte (fictícia),Adicional de férias,2870.00,373.10,2496.90,0,Conta principal fictícia,Gerador sintético
+3,2025-02-05,2025-02,2025-02-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,8600.00,1401.80,7198.20,1,Conta principal fictícia,Gerador sintético
+4,2025-02-18,2025-02,2025-02-01,Freelance,Cliente Prisma (fictício),Projeto pontual de análise,1337.23,38.77,1298.46,0,Conta principal fictícia,Gerador sintético
+5,2025-03-05,2025-03,2025-03-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,8600.00,1401.80,7198.20,1,Conta principal fictícia,Gerador sintético
+6,2025-03-21,2025-03,2025-03-01,Bônus,Empresa Horizonte (fictícia),Bônus semestral,2400.00,312.00,2088.00,0,Conta principal fictícia,Gerador sintético
+7,2025-04-05,2025-04,2025-04-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,8600.00,1401.80,7198.20,1,Conta principal fictícia,Gerador sintético
+8,2025-04-18,2025-04,2025-04-01,Freelance,Cliente Prisma (fictício),Projeto pontual de análise,957.22,66.46,890.77,0,Conta principal fictícia,Gerador sintético
+9,2025-05-05,2025-05,2025-05-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,8600.00,1401.80,7198.20,1,Conta principal fictícia,Gerador sintético
+10,2025-06-05,2025-06,2025-06-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,8600.00,1401.80,7198.20,1,Conta principal fictícia,Gerador sintético
+11,2025-06-18,2025-06,2025-06-01,Freelance,Cliente Prisma (fictício),Projeto pontual de análise,883.16,2.61,880.55,0,Conta principal fictícia,Gerador sintético
+12,2025-07-05,2025-07,2025-07-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,9030.00,1471.89,7558.11,1,Conta principal fictícia,Gerador sintético
+13,2025-08-05,2025-08,2025-08-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,9030.00,1471.89,7558.11,1,Conta principal fictícia,Gerador sintético
+14,2025-08-18,2025-08,2025-08-01,Freelance,Cliente Prisma (fictício),Projeto pontual de análise,863.62,14.60,849.01,0,Conta principal fictícia,Gerador sintético
+15,2025-09-05,2025-09,2025-09-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,9030.00,1471.89,7558.11,1,Conta principal fictícia,Gerador sintético
+16,2025-09-19,2025-09,2025-09-01,Bônus,Empresa Horizonte (fictícia),Bônus semestral,2650.00,344.50,2305.50,0,Conta principal fictícia,Gerador sintético
+17,2025-10-05,2025-10,2025-10-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,9030.00,1471.89,7558.11,1,Conta principal fictícia,Gerador sintético
+18,2025-10-18,2025-10,2025-10-01,Freelance,Cliente Prisma (fictício),Projeto pontual de análise,1241.96,1.00,1240.96,0,Conta principal fictícia,Gerador sintético
+19,2025-11-05,2025-11,2025-11-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,9030.00,1471.89,7558.11,1,Conta principal fictícia,Gerador sintético
+20,2025-11-28,2025-11,2025-11-01,13º salário,Empresa Horizonte (fictícia),Primeira parcela do 13º,4515.00,0.00,4515.00,0,Conta principal fictícia,Gerador sintético
+21,2025-12-05,2025-12,2025-12-01,Salário,Empresa Horizonte (fictícia),Salário mensal líquido,9030.00,1471.89,7558.11,1,Conta principal fictícia,Gerador sintético
+22,2025-12-18,2025-12,2025-12-01,Freelance,Cliente Prisma (fictício),Projeto pontual de análise,995.02,81.76,913.26,0,Conta principal fictícia,Gerador sintético
+23,2025-12-19,2025-12,2025-12-01,13º salário,Empresa Horizonte (fictícia),Segunda parcela do 13º,4515.00,735.00,3780.00,0,Conta principal fictícia,Gerador sintético

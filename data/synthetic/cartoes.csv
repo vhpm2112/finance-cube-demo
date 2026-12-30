@@ -1,0 +1,3 @@
+id,cartao,limite,fatura_atual_ref,obs
+1,Cartão Aurora Demo,18000.00,2026-01,Cartão principal da persona fictícia
+2,Cartão Prisma Demo,9000.00,,Sem fatura na demonstração
