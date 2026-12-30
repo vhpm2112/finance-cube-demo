@@ -1,0 +1,10 @@
+node_modules/
+.env
+.cubestore/
+*.duckdb
+*.duckdb.wal
+.DS_Store
+# Nunca versionar dados privados ou planilhas reais.
+data/private/
+fontes/**/*.xlsx
+*.local.csv
