@@ -1,0 +1,28 @@
+cubes:
+  - name: parcelamentos
+    title: Parcelamentos contratados
+    sql: SELECT * FROM read_csv_auto('data/synthetic/parcelamentos.csv', header = true)
+    measures:
+      - {name: valor_restante, title: Valor restante, sql: valor_restante, type: sum, format: currency}
+      - {name: qtd_planos, title: Planos, type: count}
+      - {name: compra_total, title: Compra total, sql: compra_total_estimada, type: sum, format: currency}
+    dimensions:
+      - {name: id, sql: id, type: number, primary_key: true, public: false}
+      - {name: estabelecimento, title: Estabelecimento fictício, sql: estabelecimento, type: string}
+      - {name: categoria, title: Categoria, sql: categoria, type: string}
+      - {name: valor_parcela, title: Valor da parcela, sql: valor_parcela, type: number}
+      - {name: total_parcelas, title: Total de parcelas, sql: total_parcelas, type: number}
+      - {name: ultima_parcela_vista, title: Última parcela vista, sql: ultima_parcela_vista, type: number}
+      - {name: parcelas_restantes, title: Parcelas restantes, sql: parcelas_restantes, type: number}
+      - {name: termina_em, title: Termina em, sql: termina_em, type: string}
+      - {name: ativo, title: Ativo, sql: ativo, type: number}
+  - name: projecao
+    title: Projeção de parcelas já contratadas
+    description: Somente compromissos já contratados; não inventa compras futuras.
+    sql: SELECT * FROM read_csv_auto('data/synthetic/projecao_mensal.csv', header = true)
+    measures:
+      - {name: parcelas_contratadas, title: Parcelas contratadas, sql: parcelas_contratadas, type: sum, format: currency}
+      - {name: folga_para_meta, title: Folga até a meta, sql: folga_para_meta, type: sum, format: currency}
+    dimensions:
+      - {name: mes_data, title: Mês, sql: "CAST(mes_data AS DATE)", type: time}
+      - {name: mes_ref, title: Mês (ref), sql: mes_ref, type: string, primary_key: true}

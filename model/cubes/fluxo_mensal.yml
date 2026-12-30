@@ -1,0 +1,16 @@
+cubes:
+  - name: fluxo_mensal
+    title: Fluxo mensal
+    description: Entradas da competência comparadas à fatura que vence no mês.
+    sql: SELECT * FROM read_csv_auto('data/synthetic/fluxo_mensal.csv', header = true)
+    measures:
+      - {name: entradas_liquidas, title: Entradas líquidas, sql: entradas_liquidas, type: sum, format: currency}
+      - {name: salario_liquido, title: Salário líquido, sql: salario_liquido, type: sum, format: currency}
+      - {name: compras_novas, title: Compras novas, sql: compras_novas, type: sum, format: currency}
+      - {name: fatura_vencimento, title: Fatura do vencimento, sql: fatura_vencimento, type: sum, format: currency}
+      - {name: saldo_apos_fatura, title: Sobra após a fatura, sql: saldo_apos_fatura, type: sum, format: currency}
+      - {name: comprometimento_fatura, title: Comprometimento das entradas, sql: "{fatura_vencimento} / NULLIF({entradas_liquidas}, 0)", type: number, format: percent}
+      - {name: taxa_sobra, title: Taxa de sobra, sql: "{saldo_apos_fatura} / NULLIF({entradas_liquidas}, 0)", type: number, format: percent}
+    dimensions:
+      - {name: competencia_data, title: Competência, sql: "CAST(competencia_data AS DATE)", type: time}
+      - {name: competencia, title: Competência (ref), sql: competencia, type: string, primary_key: true}

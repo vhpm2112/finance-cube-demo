@@ -1,0 +1,35 @@
+cubes:
+  - name: investimentos
+    title: Posição de investimentos fictícios
+    sql: SELECT * FROM read_csv_auto('data/synthetic/investimentos_posicao.csv', header = true)
+    measures:
+      - {name: patrimonio_investido, title: Patrimônio investido, sql: valor_atualizado, type: sum, format: currency}
+      - {name: qtd_ativos, title: Ativos, type: count}
+    dimensions:
+      - {name: id, sql: id, type: number, primary_key: true, public: false}
+      - {name: ativo, title: Ativo fictício, sql: ativo, type: string}
+      - {name: produto, title: Produto, sql: produto, type: string}
+      - {name: preco_fechamento, title: Preço de fechamento, sql: preco_fechamento, type: number}
+      - {name: classe, title: Classe, sql: classe, type: string}
+      - {name: quantidade, title: Quantidade, sql: quantidade, type: number}
+      - {name: instituicao, title: Instituição, sql: instituicao, type: string}
+      - {name: data_posicao, title: Data da posição, sql: "CAST(data_posicao AS DATE)", type: time}
+  - name: investimentos_anual
+    title: Evolução anual fictícia
+    sql: SELECT * FROM read_csv_auto('data/synthetic/investimentos_anual.csv', header = true)
+    measures:
+      - {name: patrimonio_fim_ano, title: Patrimônio no fim do ano, sql: patrimonio_fim_ano, type: sum, format: currency}
+      - {name: proventos_ano, title: Proventos do ano, sql: proventos_ano, type: sum, format: currency}
+    dimensions:
+      - {name: ano_data, title: Ano, sql: "CAST(ano_data AS DATE)", type: time}
+      - {name: ano, title: Ano (número), sql: ano, type: number, primary_key: true}
+  - name: proventos
+    title: Proventos fictícios
+    sql: SELECT * FROM read_csv_auto('data/synthetic/proventos.csv', header = true)
+    measures:
+      - {name: valor_liquido, title: Proventos líquidos, sql: valor_liquido, type: sum, format: currency}
+    dimensions:
+      - {name: id, sql: id, type: number, primary_key: true, public: false}
+      - {name: ano_data, title: Ano, sql: "CAST(ano_data AS DATE)", type: time}
+      - {name: ativo, title: Ativo fictício, sql: ativo, type: string}
+      - {name: tipo_evento, title: Tipo de evento, sql: tipo_evento, type: string}

@@ -1,0 +1,55 @@
+cubes:
+  - name: metas
+    title: Metas fictícias
+    sql: SELECT * FROM read_csv_auto('data/synthetic/metas.csv', header = true)
+    measures:
+      - {name: valor_alvo, title: Valor alvo, sql: valor_alvo, type: sum, format: currency}
+    dimensions:
+      - {name: id, sql: id, type: number, primary_key: true, public: false}
+      - {name: meta, title: Meta, sql: meta, type: string}
+      - {name: status, title: Status, sql: status, type: string}
+  - name: cartoes
+    title: Cartões fictícios e limites
+    sql: SELECT * FROM read_csv_auto('data/synthetic/cartoes.csv', header = true)
+    measures:
+      - {name: limite, title: Limite, sql: limite, type: sum, format: currency}
+    dimensions:
+      - {name: cartao, title: Cartão fictício, sql: cartao, type: string}
+      - {name: obs, title: Observação, sql: obs, type: string}
+      - {name: fatura_atual_ref, title: Fatura atual, sql: fatura_atual_ref, type: string}
+  - name: cambio_diario
+    title: Câmbio diário sintético
+    description: Série fictícia inspirada no conceito de PTAX diária.
+    sql: SELECT * FROM read_csv_auto('data/synthetic/cambio_diario.csv', header = true)
+    measures:
+      - {name: cotacao_media, title: Cotação média, sql: cotacao_brl, type: avg}
+    dimensions:
+      - {name: data, title: Data, sql: "CAST(data AS DATE)", type: time, primary_key: true}
+      - {name: moeda, title: Moeda, sql: moeda, type: string}
+      - {name: fonte, title: Fonte, sql: fonte, type: string}
+  - name: gastos_internacionais
+    title: Gastos internacionais fictícios
+    sql: SELECT * FROM read_csv_auto('data/synthetic/gastos_internacionais.csv', header = true)
+    measures:
+      - {name: valor_brl, title: Valor convertido, sql: valor_brl, type: sum, format: currency}
+      - {name: iof_brl, title: IOF fictício, sql: iof_brl, type: sum, format: currency}
+      - {name: total_brl, title: Total com IOF, sql: total_brl, type: sum, format: currency}
+      - {name: valor_usd, title: Valor em USD, sql: valor_usd_estimado, type: sum}
+    dimensions:
+      - {name: id, sql: id, type: number, primary_key: true, public: false}
+      - {name: data_compra, title: Data da compra, sql: "CAST(data_compra AS DATE)", type: time}
+      - {name: estabelecimento, title: Estabelecimento fictício, sql: estabelecimento, type: string}
+      - {name: moeda_original, title: Moeda original, sql: moeda_original, type: string}
+      - {name: cotacao_brl, title: Cotação, sql: cotacao_brl, type: number}
+      - {name: cidade_pais, title: Cidade/País, sql: cidade_pais, type: string}
+  - name: fontes
+    title: Fontes sintéticas
+    sql: "SELECT * FROM read_csv_auto('data/synthetic/fontes.csv', header=true)"
+    measures:
+      - {name: qtd_fontes, title: Fontes, type: count}
+    dimensions:
+      - {name: id, sql: id, type: number, primary_key: true, public: false}
+      - {name: fonte, title: Fonte, sql: fonte, type: string}
+      - {name: conteudo, title: Conteúdo, sql: conteudo, type: string}
+      - {name: status, title: Status, sql: status, type: string}
+      - {name: atualizado_em, title: Atualizado em, sql: atualizado_em, type: string}

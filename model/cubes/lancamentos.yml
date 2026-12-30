@@ -1,0 +1,33 @@
+cubes:
+  - name: lancamentos
+    title: Lançamentos do cartão
+    description: Compras fictícias. Pagamento de fatura não é gasto; estornos reduzem o gasto.
+    sql: SELECT * FROM read_csv_auto('data/synthetic/lancamentos.csv', header = true)
+    measures:
+      - {name: gasto_total, title: Gasto total líquido, sql: valor, type: sum, format: currency, filters: [{sql: "{CUBE}.eh_gasto = 1"}]}
+      - {name: compras_novas, title: Compras novas, sql: valor, type: sum, format: currency, filters: [{sql: "{CUBE}.eh_gasto = 1 AND ({CUBE}.eh_parcelado = 0 OR {CUBE}.parcela_atual = 1)"}]}
+      - {name: gasto_parcelado, title: Gasto parcelado, sql: valor, type: sum, format: currency, filters: [{sql: "{CUBE}.eh_gasto = 1 AND {CUBE}.eh_parcelado = 1"}]}
+      - {name: gasto_a_vista, title: Gasto à vista líquido, sql: valor, type: sum, format: currency, filters: [{sql: "{CUBE}.eh_gasto = 1 AND {CUBE}.eh_parcelado = 0"}]}
+      - {name: estornos, title: Estornos e créditos, sql: valor, type: sum, format: currency, filters: [{sql: "{CUBE}.eh_estorno = 1"}]}
+      - {name: qtd_lancamentos, title: Quantidade de lançamentos, type: count, filters: [{sql: "{CUBE}.eh_gasto = 1"}]}
+      - {name: ticket_medio, title: Ticket médio, sql: "{gasto_total} / NULLIF({qtd_lancamentos}, 0)", type: number, format: currency}
+    dimensions:
+      - {name: id, sql: id, type: number, primary_key: true}
+      - {name: fatura_data, title: Mês da fatura, sql: "CAST(fatura_data AS DATE)", type: time}
+      - {name: data_compra, title: Data da compra, sql: "CAST(data_compra AS DATE)", type: time}
+      - {name: fatura_ref, title: Fatura, sql: fatura_ref, type: string}
+      - {name: fatura_status, title: Status da fatura, sql: fatura_status, type: string}
+      - {name: categoria, title: Categoria, sql: categoria, type: string}
+      - {name: descricao_original, title: Descrição original, sql: descricao_original, type: string}
+      - {name: eh_parcelado, title: Parcelado, sql: eh_parcelado, type: number}
+      - {name: estabelecimento, title: Estabelecimento fictício, sql: estabelecimento, type: string}
+      - {name: tipo_compra, title: Tipo de compra, sql: tipo_compra, type: string}
+      - {name: parcela_atual, title: Parcela atual, sql: parcela_atual, type: number}
+      - {name: parcela_total, title: Total de parcelas, sql: parcela_total, type: number}
+    pre_aggregations:
+      - name: gasto_por_mes_e_categoria
+        measures: [gasto_total, compras_novas, gasto_parcelado, gasto_a_vista, qtd_lancamentos]
+        dimensions: [categoria, tipo_compra]
+        time_dimension: fatura_data
+        granularity: month
+        refresh_key: {every: 1 day}

@@ -1,0 +1,18 @@
+views:
+  - name: finance_cube
+    title: FINANCE CUBE Demo
+    description: Métricas de gasto para dashboard, BI e IA consultarem a mesma definição.
+    cubes:
+      - join_path: lancamentos
+        includes: [gasto_total, compras_novas, gasto_parcelado, gasto_a_vista, estornos,
+                   qtd_lancamentos, ticket_medio, fatura_data, data_compra, fatura_ref,
+                   fatura_status, categoria, estabelecimento, tipo_compra,
+                   parcela_atual, parcela_total]
+  - name: fluxo_financeiro
+    title: Fluxo financeiro demo
+    description: Entradas, salário, compras novas e fatura do vencimento por competência.
+    cubes:
+      - join_path: fluxo_mensal
+        includes: [entradas_liquidas, salario_liquido, compras_novas,
+                   fatura_vencimento, saldo_apos_fatura,
+                   comprometimento_fatura, taxa_sobra, competencia_data, competencia]

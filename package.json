@@ -1,0 +1,19 @@
+{
+  "name": "finance-cube-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FINANCE CUBE Demo — camada semântica financeira com Cube.js, DuckDB e dados 100% fictícios",
+  "scripts": {
+    "generate": "python3 scripts/gerar_dados_ficticios.py",
+    "validate": "python3 scripts/validar_dados.py",
+    "privacy": "python3 scripts/verificar_privacidade.py",
+    "start": "cubejs-server"
+  },
+  "dependencies": {
+    "@cubejs-backend/duckdb-driver": "1.8.48",
+    "@cubejs-backend/server": "1.8.48"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

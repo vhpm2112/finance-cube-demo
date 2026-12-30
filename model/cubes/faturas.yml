@@ -1,0 +1,19 @@
+cubes:
+  - name: faturas
+    title: Faturas e reconciliação
+    description: Total declarado fictício versus soma reconciliada dos lançamentos.
+    sql: SELECT * FROM read_csv_auto('data/synthetic/faturas.csv', header = true)
+    measures:
+      - {name: total_declarado, title: Total declarado, sql: total_declarado, type: sum, format: currency}
+      - {name: gasto_liquido, title: Gasto líquido reconciliado, sql: gasto_liquido, type: sum, format: currency}
+      - {name: diferenca_reconciliacao, title: Diferença de reconciliação, sql: diferenca_reconciliacao, type: sum, format: currency}
+      - {name: parcelado, title: Parcelado, sql: parcelado, type: sum, format: currency}
+      - {name: a_vista_liquido, title: À vista líquido, sql: a_vista_liquido, type: sum, format: currency}
+      - {name: pagamentos_fatura_anterior, title: Pagamento da fatura anterior, sql: pagamentos_fatura_anterior, type: sum, format: currency}
+      - {name: estornos, title: Estornos, sql: estornos, type: sum, format: currency}
+      - {name: n_lancamentos_gasto, title: Lançamentos de gasto, sql: n_lancamentos_gasto, type: sum}
+      - {name: n_parcelas, title: Quantidade de parcelas, sql: n_parcelas, type: sum}
+    dimensions:
+      - {name: fatura_data, title: Mês da fatura, sql: "CAST(fatura_data AS DATE)", type: time}
+      - {name: fatura_ref, title: Fatura, sql: fatura_ref, type: string, primary_key: true}
+      - {name: status, title: Status, sql: status, type: string}
