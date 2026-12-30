@@ -1,0 +1,19 @@
+mes_ref,mes_data,estabelecimento,categoria,parcela_numero,valor,tipo
+2026-03,2026-03-01,Escola Dados Abertos,Educação,12,230.00,parcela contratada
+2026-03,2026-03-01,Clínica Bem Viver Demo,Saúde,9,230.00,parcela contratada
+2026-03,2026-03-01,Loja Vetor,Compras,7,249.90,parcela contratada
+2026-04,2026-04-01,Loja Vetor,Compras,8,249.90,parcela contratada
+2026-05,2026-05-01,Loja Vetor,Compras,9,249.90,parcela contratada
+2026-06,2026-06-01,Loja Vetor,Compras,10,249.90,parcela contratada
+2026-03,2026-03-01,Passagens Vetor Demo,Viagem,6,294.00,parcela contratada
+2026-04,2026-04-01,Passagens Vetor Demo,Viagem,7,294.00,parcela contratada
+2026-05,2026-05-01,Passagens Vetor Demo,Viagem,8,294.00,parcela contratada
+2026-06,2026-06-01,Passagens Vetor Demo,Viagem,9,294.00,parcela contratada
+2026-07,2026-07-01,Passagens Vetor Demo,Viagem,10,294.00,parcela contratada
+2026-03,2026-03-01,Casa Ninho,Casa,5,210.00,parcela contratada
+2026-04,2026-04-01,Casa Ninho,Casa,6,210.00,parcela contratada
+2026-05,2026-05-01,Casa Ninho,Casa,7,210.00,parcela contratada
+2026-06,2026-06-01,Casa Ninho,Casa,8,210.00,parcela contratada
+2026-03,2026-03-01,Escola Dados Abertos,Educação,4,300.00,parcela contratada
+2026-04,2026-04-01,Escola Dados Abertos,Educação,5,300.00,parcela contratada
+2026-05,2026-05-01,Escola Dados Abertos,Educação,6,300.00,parcela contratada
