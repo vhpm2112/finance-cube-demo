@@ -1,0 +1,5 @@
+id,data_compra,estabelecimento,cidade_pais,moeda_original,valor_original_estimado,cotacao_brl,cotacao_fonte,valor_usd_estimado,valor_brl,iof_brl,total_brl
+1,2025-04-18,Café Meridiano Demo,"Lisboa, Portugal",USD,18.50,5.3107,Série sintética inspirada na PTAX,18.50,98.25,3.44,101.69
+2,2025-07-09,Livraria Atlântico Demo,"Madri, Espanha",USD,42.00,5.3539,Série sintética inspirada na PTAX,42.00,224.86,7.87,232.73
+3,2025-10-14,Bistrô Jardim Demo,"Montreal, Canadá",USD,36.75,5.4335,Série sintética inspirada na PTAX,36.75,199.68,6.99,206.67
+4,2025-12-06,Loja Farol Demo,"Cidade do Cabo, África do Sul",USD,64.20,5.5709,Série sintética inspirada na PTAX,64.20,357.65,12.52,370.17

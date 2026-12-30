@@ -1,0 +1,4 @@
+id,meta,valor_alvo,unidade,status
+1,Teto mensal da fatura,4500.00,BRL/mês,ativa
+2,Reserva de emergência,45000.00,BRL,em andamento
+3,Taxa de sobra após fatura,0.25,proporção das entradas,ativa

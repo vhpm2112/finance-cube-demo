@@ -1,0 +1,13 @@
+id,entrada_saida,data,movimentacao,produto,instituicao,quantidade,valor_operacao
+1,Entrada,2025-01-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,30.0000,900.00
+2,Entrada,2025-02-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,30.0000,900.00
+3,Entrada,2025-03-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,30.0000,900.00
+4,Entrada,2025-04-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,30.0000,900.00
+5,Entrada,2025-05-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,30.0000,900.00
+6,Entrada,2025-06-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,30.0000,900.00
+7,Entrada,2025-07-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,36.6667,1100.00
+8,Entrada,2025-08-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,36.6667,1100.00
+9,Entrada,2025-09-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,36.6667,1100.00
+10,Entrada,2025-10-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,36.6667,1100.00
+11,Entrada,2025-11-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,36.6667,1100.00
+12,Entrada,2025-12-08,Aporte mensal fictício,Fundo Índice Aurora (fictício),Corretora Prisma Demo,36.6667,1100.00

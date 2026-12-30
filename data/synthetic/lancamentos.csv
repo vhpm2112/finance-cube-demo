@@ -1,0 +1,456 @@
+id,fatura_ref,fatura_status,fatura_data,data_compra,estabelecimento,descricao_original,categoria,categoria_detalhada,valor,eh_gasto,eh_pagamento_fatura,eh_estorno,eh_parcelado,tipo_compra,parcela_atual,parcela_total,fonte
+1,2025-01,fechada,2025-01-01,2024-12-02,Pet AuMigo,PET AUMIGO,Pet,Pet,82.86,1,0,0,0,à vista,0,0,Gerador sintético
+2,2025-01,fechada,2025-01-01,2024-12-03,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,61.01,1,0,0,0,à vista,0,0,Gerador sintético
+3,2025-01,fechada,2025-01-01,2024-12-04,Casa Ninho,CASA NINHO,Compras,Compras,304.12,1,0,0,0,à vista,0,0,Gerador sintético
+4,2025-01,fechada,2025-01-01,2024-12-06,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,89.90,1,0,0,0,à vista,0,0,Gerador sintético
+5,2025-01,fechada,2025-01-01,2024-12-07,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,130.45,1,0,0,0,à vista,0,0,Gerador sintético
+6,2025-01,fechada,2025-01-01,2024-12-07,Cinema Lume,CINEMA LUME,Lazer,Lazer,38.25,1,0,0,0,à vista,0,0,Gerador sintético
+7,2025-01,fechada,2025-01-01,2024-12-08,Escola Dados Abertos,ESCOLA DADOS ABERTOS,Educação,Educação,286.68,1,0,0,0,à vista,0,0,Gerador sintético
+8,2025-01,fechada,2025-01-01,2024-12-09,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,80.27,1,0,0,0,à vista,0,0,Gerador sintético
+9,2025-01,fechada,2025-01-01,2024-12-12,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,159.98,1,0,0,0,à vista,0,0,Gerador sintético
+10,2025-01,fechada,2025-01-01,2024-12-13,Papelaria Origami,PAPELARIA ORIGAMI,Compras,Compras,529.34,1,0,0,0,à vista,0,0,Gerador sintético
+11,2025-01,fechada,2025-01-01,2024-12-15,Música em Nuvem Demo,MÚSICA EM NUVEM DEMO,Assinaturas,Assinaturas,49.90,1,0,0,0,à vista,0,0,Gerador sintético
+12,2025-01,fechada,2025-01-01,2024-12-15,Passagens Vetor Demo,PASSAGENS VETOR DEMO,Viagem,Viagem,256.94,1,0,0,0,à vista,0,0,Gerador sintético
+13,2025-01,fechada,2025-01-01,2024-12-20,Música em Nuvem Demo,MÚSICA EM NUVEM DEMO,Assinaturas,Assinaturas,19.90,1,0,0,0,à vista,0,0,Gerador sintético
+14,2025-01,fechada,2025-01-01,2024-12-20,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,85.83,1,0,0,0,à vista,0,0,Gerador sintético
+15,2025-01,fechada,2025-01-01,2024-12-20,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,296.70,1,0,0,0,à vista,0,0,Gerador sintético
+16,2025-01,fechada,2025-01-01,2024-12-22,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,81.15,1,0,0,0,à vista,0,0,Gerador sintético
+17,2025-01,fechada,2025-01-01,2024-12-23,Casa Ninho,CASA NINHO,Compras,Compras,533.53,1,0,0,0,à vista,0,0,Gerador sintético
+18,2025-01,fechada,2025-01-01,2024-12-23,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,128.97,1,0,0,0,à vista,0,0,Gerador sintético
+19,2025-01,fechada,2025-01-01,2024-12-24,Cinema Lume,CINEMA LUME,Lazer,Lazer,87.36,1,0,0,0,à vista,0,0,Gerador sintético
+20,2025-01,fechada,2025-01-01,2024-12-24,Papelaria Origami,PAPELARIA ORIGAMI,Compras,Compras,191.46,1,0,0,0,à vista,0,0,Gerador sintético
+21,2025-01,fechada,2025-01-01,2024-12-25,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,22.23,1,0,0,0,à vista,0,0,Gerador sintético
+22,2025-01,fechada,2025-01-01,2024-12-25,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,132.91,1,0,0,0,à vista,0,0,Gerador sintético
+23,2025-02,fechada,2025-02-01,2024-12-26,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,72.99,1,0,0,0,à vista,0,0,Gerador sintético
+24,2025-02,fechada,2025-02-01,2024-12-26,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,59.30,1,0,0,0,à vista,0,0,Gerador sintético
+25,2025-02,fechada,2025-02-01,2024-12-28,Pet AuMigo,PET AUMIGO,Pet,Pet,66.48,1,0,0,0,à vista,0,0,Gerador sintético
+26,2025-02,fechada,2025-02-01,2024-12-28,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,23.92,1,0,0,0,à vista,0,0,Gerador sintético
+27,2025-02,fechada,2025-02-01,2024-12-28,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,58.39,1,0,0,0,à vista,0,0,Gerador sintético
+28,2025-02,fechada,2025-02-01,2025-01-05,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,222.81,1,0,0,0,à vista,0,0,Gerador sintético
+29,2025-02,fechada,2025-02-01,2025-01-05,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,23.50,1,0,0,0,à vista,0,0,Gerador sintético
+30,2025-02,fechada,2025-02-01,2025-01-06,Armazenamento Seguro Demo,ARMAZENAMENTO SEGURO DEMO,Assinaturas,Assinaturas,34.90,1,0,0,0,à vista,0,0,Gerador sintético
+31,2025-02,fechada,2025-02-01,2025-01-09,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,345.42,1,0,0,0,à vista,0,0,Gerador sintético
+32,2025-02,fechada,2025-02-01,2025-01-09,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,18.87,1,0,0,0,à vista,0,0,Gerador sintético
+33,2025-02,fechada,2025-02-01,2025-01-11,Casa Ninho,CASA NINHO,Compras,Compras,275.49,1,0,0,0,à vista,0,0,Gerador sintético
+34,2025-02,fechada,2025-02-01,2025-01-12,Cinema Lume,CINEMA LUME,Lazer,Lazer,53.25,1,0,0,0,à vista,0,0,Gerador sintético
+35,2025-02,fechada,2025-02-01,2025-01-12,Loja Vetor,LOJA VETOR 01/10,Compras,Compras,219.90,1,0,0,1,parcelado,1,10,Gerador sintético
+36,2025-02,fechada,2025-02-01,2025-01-13,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,293.13,1,0,0,0,à vista,0,0,Gerador sintético
+37,2025-02,fechada,2025-02-01,2025-01-13,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,19.69,1,0,0,0,à vista,0,0,Gerador sintético
+38,2025-02,fechada,2025-02-01,2025-01-15,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,184.97,1,0,0,0,à vista,0,0,Gerador sintético
+39,2025-02,fechada,2025-02-01,2025-01-15,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,229.09,1,0,0,0,à vista,0,0,Gerador sintético
+40,2025-02,fechada,2025-02-01,2025-01-16,Loja Vetor,LOJA VETOR,Compras,Compras,176.87,1,0,0,0,à vista,0,0,Gerador sintético
+41,2025-02,fechada,2025-02-01,2025-01-21,Utilidades Lar Demo,UTILIDADES LAR DEMO,Casa,Casa,34.87,1,0,0,0,à vista,0,0,Gerador sintético
+42,2025-02,fechada,2025-02-01,2025-01-24,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,302.95,1,0,0,0,à vista,0,0,Gerador sintético
+43,2025-02,fechada,2025-02-01,2025-01-25,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,273.62,1,0,0,0,à vista,0,0,Gerador sintético
+44,2025-02,fechada,2025-02-01,2025-01-25,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,24.82,1,0,0,0,à vista,0,0,Gerador sintético
+45,2025-02,fechada,2025-02-01,2025-01-25,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,106.34,1,0,0,0,à vista,0,0,Gerador sintético
+46,2025-02,fechada,2025-02-01,2025-02-10,Pagamento de fatura,PAGAMENTO FATURA 2025-01,Pagamento,Pagamento,-3649.74,0,1,0,0,pagamento,0,0,Gerador sintético
+47,2025-03,fechada,2025-03-01,2025-01-12,Loja Vetor,LOJA VETOR 02/10,Compras,Compras,219.90,1,0,0,1,parcelado,2,10,Gerador sintético
+48,2025-03,fechada,2025-03-01,2025-01-26,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,60.31,1,0,0,0,à vista,0,0,Gerador sintético
+49,2025-03,fechada,2025-03-01,2025-01-26,Loja Vetor,LOJA VETOR,Compras,Compras,410.08,1,0,0,0,à vista,0,0,Gerador sintético
+50,2025-03,fechada,2025-03-01,2025-01-26,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,156.52,1,0,0,0,à vista,0,0,Gerador sintético
+51,2025-03,fechada,2025-03-01,2025-01-26,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,12.77,1,0,0,0,à vista,0,0,Gerador sintético
+52,2025-03,fechada,2025-03-01,2025-01-27,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,205.63,1,0,0,0,à vista,0,0,Gerador sintético
+53,2025-03,fechada,2025-03-01,2025-01-28,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,225.80,1,0,0,0,à vista,0,0,Gerador sintético
+54,2025-03,fechada,2025-03-01,2025-02-01,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,20.25,1,0,0,0,à vista,0,0,Gerador sintético
+55,2025-03,fechada,2025-03-01,2025-02-01,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,43.77,1,0,0,0,à vista,0,0,Gerador sintético
+56,2025-03,fechada,2025-03-01,2025-02-03,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,15.38,1,0,0,0,à vista,0,0,Gerador sintético
+57,2025-03,fechada,2025-03-01,2025-02-05,Casa Ninho,CASA NINHO,Compras,Compras,183.26,1,0,0,0,à vista,0,0,Gerador sintético
+58,2025-03,fechada,2025-03-01,2025-02-06,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,29.44,1,0,0,0,à vista,0,0,Gerador sintético
+59,2025-03,fechada,2025-03-01,2025-02-06,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,23.14,1,0,0,0,à vista,0,0,Gerador sintético
+60,2025-03,fechada,2025-03-01,2025-02-07,Papelaria Origami,PAPELARIA ORIGAMI,Compras,Compras,41.73,1,0,0,0,à vista,0,0,Gerador sintético
+61,2025-03,fechada,2025-03-01,2025-02-07,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO,Viagem,Viagem,699.07,1,0,0,0,à vista,0,0,Gerador sintético
+62,2025-03,fechada,2025-03-01,2025-02-08,Cinema Lume,CINEMA LUME,Lazer,Lazer,130.27,1,0,0,0,à vista,0,0,Gerador sintético
+63,2025-03,fechada,2025-03-01,2025-02-08,Casa Ninho,CASA NINHO 01/06,Casa,Casa,220.00,1,0,0,1,parcelado,1,6,Gerador sintético
+64,2025-03,fechada,2025-03-01,2025-02-15,Música em Nuvem Demo,MÚSICA EM NUVEM DEMO,Assinaturas,Assinaturas,59.90,1,0,0,0,à vista,0,0,Gerador sintético
+65,2025-03,fechada,2025-03-01,2025-02-16,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,136.71,1,0,0,0,à vista,0,0,Gerador sintético
+66,2025-03,fechada,2025-03-01,2025-02-18,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,317.03,1,0,0,0,à vista,0,0,Gerador sintético
+67,2025-03,fechada,2025-03-01,2025-02-18,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,58.01,1,0,0,0,à vista,0,0,Gerador sintético
+68,2025-03,fechada,2025-03-01,2025-02-18,Utilidades Lar Demo,UTILIDADES LAR DEMO,Casa,Casa,136.05,1,0,0,0,à vista,0,0,Gerador sintético
+69,2025-03,fechada,2025-03-01,2025-02-18,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,294.36,1,0,0,0,à vista,0,0,Gerador sintético
+70,2025-03,fechada,2025-03-01,2025-02-21,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,30.41,1,0,0,0,à vista,0,0,Gerador sintético
+71,2025-03,fechada,2025-03-01,2025-02-24,Cinema Lume,CINEMA LUME,Lazer,Lazer,51.15,1,0,0,0,à vista,0,0,Gerador sintético
+72,2025-03,fechada,2025-03-01,2025-02-24,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,292.05,1,0,0,0,à vista,0,0,Gerador sintético
+73,2025-03,fechada,2025-03-01,2025-02-24,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,217.25,1,0,0,0,à vista,0,0,Gerador sintético
+74,2025-03,fechada,2025-03-01,2025-02-25,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,290.31,1,0,0,0,à vista,0,0,Gerador sintético
+75,2025-03,fechada,2025-03-01,2025-03-10,Pagamento de fatura,PAGAMENTO FATURA 2025-02,Pagamento,Pagamento,-3121.57,0,1,0,0,pagamento,0,0,Gerador sintético
+76,2025-04,fechada,2025-04-01,2025-01-12,Loja Vetor,LOJA VETOR 03/10,Compras,Compras,219.90,1,0,0,1,parcelado,3,10,Gerador sintético
+77,2025-04,fechada,2025-04-01,2025-02-08,Casa Ninho,CASA NINHO 02/06,Casa,Casa,220.00,1,0,0,1,parcelado,2,6,Gerador sintético
+78,2025-04,fechada,2025-04-01,2025-02-26,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,19.38,1,0,0,0,à vista,0,0,Gerador sintético
+79,2025-04,fechada,2025-04-01,2025-02-27,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,110.85,1,0,0,0,à vista,0,0,Gerador sintético
+80,2025-04,fechada,2025-04-01,2025-02-27,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,200.57,1,0,0,0,à vista,0,0,Gerador sintético
+81,2025-04,fechada,2025-04-01,2025-02-27,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,24.62,1,0,0,0,à vista,0,0,Gerador sintético
+82,2025-04,fechada,2025-04-01,2025-02-27,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,286.64,1,0,0,0,à vista,0,0,Gerador sintético
+83,2025-04,fechada,2025-04-01,2025-02-27,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,63.43,1,0,0,0,à vista,0,0,Gerador sintético
+84,2025-04,fechada,2025-04-01,2025-02-28,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,114.59,1,0,0,0,à vista,0,0,Gerador sintético
+85,2025-04,fechada,2025-04-01,2025-02-28,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,60.97,1,0,0,0,à vista,0,0,Gerador sintético
+86,2025-04,fechada,2025-04-01,2025-02-28,Cinema Lume,CINEMA LUME,Lazer,Lazer,40.69,1,0,0,0,à vista,0,0,Gerador sintético
+87,2025-04,fechada,2025-04-01,2025-03-01,Escola Dados Abertos,ESCOLA DADOS ABERTOS,Educação,Educação,123.48,1,0,0,0,à vista,0,0,Gerador sintético
+88,2025-04,fechada,2025-04-01,2025-03-01,Passagens Vetor Demo,PASSAGENS VETOR DEMO,Viagem,Viagem,606.89,1,0,0,0,à vista,0,0,Gerador sintético
+89,2025-04,fechada,2025-04-01,2025-03-06,Música em Nuvem Demo,MÚSICA EM NUVEM DEMO,Assinaturas,Assinaturas,24.90,1,0,0,0,à vista,0,0,Gerador sintético
+90,2025-04,fechada,2025-04-01,2025-03-06,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,246.47,1,0,0,0,à vista,0,0,Gerador sintético
+91,2025-04,fechada,2025-04-01,2025-03-06,Música em Nuvem Demo,MÚSICA EM NUVEM DEMO,Assinaturas,Assinaturas,89.90,1,0,0,0,à vista,0,0,Gerador sintético
+92,2025-04,fechada,2025-04-01,2025-03-07,Papelaria Origami,PAPELARIA ORIGAMI,Compras,Compras,126.22,1,0,0,0,à vista,0,0,Gerador sintético
+93,2025-04,fechada,2025-04-01,2025-03-07,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,11.91,1,0,0,0,à vista,0,0,Gerador sintético
+94,2025-04,fechada,2025-04-01,2025-03-09,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,269.23,1,0,0,0,à vista,0,0,Gerador sintético
+95,2025-04,fechada,2025-04-01,2025-03-10,Armazenamento Seguro Demo,ARMAZENAMENTO SEGURO DEMO,Assinaturas,Assinaturas,34.90,1,0,0,0,à vista,0,0,Gerador sintético
+96,2025-04,fechada,2025-04-01,2025-03-15,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,250.69,1,0,0,0,à vista,0,0,Gerador sintético
+97,2025-04,fechada,2025-04-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 01/12,Educação,Educação,230.00,1,0,0,1,parcelado,1,12,Gerador sintético
+98,2025-04,fechada,2025-04-01,2025-03-19,Loja Vetor,LOJA VETOR,Compras,Compras,122.62,1,0,0,0,à vista,0,0,Gerador sintético
+99,2025-04,fechada,2025-04-01,2025-03-21,Loja Vetor,LOJA VETOR,Compras,Compras,236.19,1,0,0,0,à vista,0,0,Gerador sintético
+100,2025-04,fechada,2025-04-01,2025-03-22,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,114.77,1,0,0,0,à vista,0,0,Gerador sintético
+101,2025-04,fechada,2025-04-01,2025-03-22,Loja Vetor,ESTORNO LOJA VETOR,Compras,Compras,-129.90,1,0,1,0,à vista,0,0,Gerador sintético
+102,2025-04,fechada,2025-04-01,2025-03-23,Casa Ninho,CASA NINHO,Compras,Compras,326.14,1,0,0,0,à vista,0,0,Gerador sintético
+103,2025-04,fechada,2025-04-01,2025-03-24,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,61.44,1,0,0,0,à vista,0,0,Gerador sintético
+104,2025-04,fechada,2025-04-01,2025-03-24,Farmácia Vida Clara,FARMÁCIA VIDA CLARA,Saúde,Saúde,55.46,1,0,0,0,à vista,0,0,Gerador sintético
+105,2025-04,fechada,2025-04-01,2025-03-24,Casa Ninho,CASA NINHO,Compras,Compras,79.66,1,0,0,0,à vista,0,0,Gerador sintético
+106,2025-04,fechada,2025-04-01,2025-03-25,Casa Ninho,CASA NINHO,Compras,Compras,29.81,1,0,0,0,à vista,0,0,Gerador sintético
+107,2025-04,fechada,2025-04-01,2025-04-10,Pagamento de fatura,PAGAMENTO FATURA 2025-03,Pagamento,Pagamento,-4580.55,0,1,0,0,pagamento,0,0,Gerador sintético
+108,2025-05,fechada,2025-05-01,2025-01-12,Loja Vetor,LOJA VETOR 04/10,Compras,Compras,219.90,1,0,0,1,parcelado,4,10,Gerador sintético
+109,2025-05,fechada,2025-05-01,2025-02-08,Casa Ninho,CASA NINHO 03/06,Casa,Casa,220.00,1,0,0,1,parcelado,3,6,Gerador sintético
+110,2025-05,fechada,2025-05-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 02/12,Educação,Educação,230.00,1,0,0,1,parcelado,2,12,Gerador sintético
+111,2025-05,fechada,2025-05-01,2025-03-26,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,152.28,1,0,0,0,à vista,0,0,Gerador sintético
+112,2025-05,fechada,2025-05-01,2025-03-26,Casa Ninho,CASA NINHO,Compras,Compras,43.24,1,0,0,0,à vista,0,0,Gerador sintético
+113,2025-05,fechada,2025-05-01,2025-03-27,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,65.32,1,0,0,0,à vista,0,0,Gerador sintético
+114,2025-05,fechada,2025-05-01,2025-03-27,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,278.20,1,0,0,0,à vista,0,0,Gerador sintético
+115,2025-05,fechada,2025-05-01,2025-03-27,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,131.80,1,0,0,0,à vista,0,0,Gerador sintético
+116,2025-05,fechada,2025-05-01,2025-03-28,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,223.91,1,0,0,0,à vista,0,0,Gerador sintético
+117,2025-05,fechada,2025-05-01,2025-04-01,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,192.09,1,0,0,0,à vista,0,0,Gerador sintético
+118,2025-05,fechada,2025-05-01,2025-04-01,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,27.38,1,0,0,0,à vista,0,0,Gerador sintético
+119,2025-05,fechada,2025-05-01,2025-04-01,Cinema Lume,CINEMA LUME,Lazer,Lazer,17.23,1,0,0,0,à vista,0,0,Gerador sintético
+120,2025-05,fechada,2025-05-01,2025-04-01,Veterinária Campo Verde Demo,VETERINÁRIA CAMPO VERDE DEMO,Pet,Pet,174.05,1,0,0,0,à vista,0,0,Gerador sintético
+121,2025-05,fechada,2025-05-01,2025-04-02,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,69.55,1,0,0,0,à vista,0,0,Gerador sintético
+122,2025-05,fechada,2025-05-01,2025-04-07,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,270.90,1,0,0,0,à vista,0,0,Gerador sintético
+123,2025-05,fechada,2025-05-01,2025-04-08,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,41.26,1,0,0,0,à vista,0,0,Gerador sintético
+124,2025-05,fechada,2025-05-01,2025-04-09,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO 01/08,Viagem,Viagem,397.50,1,0,0,1,parcelado,1,8,Gerador sintético
+125,2025-05,fechada,2025-05-01,2025-04-10,Armazenamento Seguro Demo,ARMAZENAMENTO SEGURO DEMO,Assinaturas,Assinaturas,34.90,1,0,0,0,à vista,0,0,Gerador sintético
+126,2025-05,fechada,2025-05-01,2025-04-10,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,327.40,1,0,0,0,à vista,0,0,Gerador sintético
+127,2025-05,fechada,2025-05-01,2025-04-10,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,19.90,1,0,0,0,à vista,0,0,Gerador sintético
+128,2025-05,fechada,2025-05-01,2025-04-12,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,42.95,1,0,0,0,à vista,0,0,Gerador sintético
+129,2025-05,fechada,2025-05-01,2025-04-12,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,13.04,1,0,0,0,à vista,0,0,Gerador sintético
+130,2025-05,fechada,2025-05-01,2025-04-13,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,20.70,1,0,0,0,à vista,0,0,Gerador sintético
+131,2025-05,fechada,2025-05-01,2025-04-18,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,130.96,1,0,0,0,à vista,0,0,Gerador sintético
+132,2025-05,fechada,2025-05-01,2025-04-18,Loja Vetor,LOJA VETOR,Compras,Compras,57.19,1,0,0,0,à vista,0,0,Gerador sintético
+133,2025-05,fechada,2025-05-01,2025-04-18,Pet AuMigo,PET AUMIGO,Pet,Pet,47.10,1,0,0,0,à vista,0,0,Gerador sintético
+134,2025-05,fechada,2025-05-01,2025-04-18,Café Meridiano Demo,CAFÉ MERIDIANO DEMO INTERNACIONAL,Viagem,Viagem,101.69,1,0,0,0,à vista,0,0,Gerador sintético
+135,2025-05,fechada,2025-05-01,2025-04-23,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,60.23,1,0,0,0,à vista,0,0,Gerador sintético
+136,2025-05,fechada,2025-05-01,2025-04-24,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,67.76,1,0,0,0,à vista,0,0,Gerador sintético
+137,2025-05,fechada,2025-05-01,2025-04-24,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,17.85,1,0,0,0,à vista,0,0,Gerador sintético
+138,2025-05,fechada,2025-05-01,2025-04-24,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,107.72,1,0,0,0,à vista,0,0,Gerador sintético
+139,2025-05,fechada,2025-05-01,2025-04-25,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,303.36,1,0,0,0,à vista,0,0,Gerador sintético
+140,2025-05,fechada,2025-05-01,2025-04-25,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,126.39,1,0,0,0,à vista,0,0,Gerador sintético
+141,2025-05,fechada,2025-05-01,2025-04-25,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,64.26,1,0,0,0,à vista,0,0,Gerador sintético
+142,2025-05,fechada,2025-05-01,2025-05-10,Pagamento de fatura,PAGAMENTO FATURA 2025-04,Pagamento,Pagamento,-4272.42,0,1,0,0,pagamento,0,0,Gerador sintético
+143,2025-06,fechada,2025-06-01,2025-01-12,Loja Vetor,LOJA VETOR 05/10,Compras,Compras,219.90,1,0,0,1,parcelado,5,10,Gerador sintético
+144,2025-06,fechada,2025-06-01,2025-02-08,Casa Ninho,CASA NINHO 04/06,Casa,Casa,220.00,1,0,0,1,parcelado,4,6,Gerador sintético
+145,2025-06,fechada,2025-06-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 03/12,Educação,Educação,230.00,1,0,0,1,parcelado,3,12,Gerador sintético
+146,2025-06,fechada,2025-06-01,2025-04-09,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO 02/08,Viagem,Viagem,397.50,1,0,0,1,parcelado,2,8,Gerador sintético
+147,2025-06,fechada,2025-06-01,2025-04-26,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,174.60,1,0,0,0,à vista,0,0,Gerador sintético
+148,2025-06,fechada,2025-06-01,2025-04-26,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,15.77,1,0,0,0,à vista,0,0,Gerador sintético
+149,2025-06,fechada,2025-06-01,2025-04-26,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,156.73,1,0,0,0,à vista,0,0,Gerador sintético
+150,2025-06,fechada,2025-06-01,2025-04-27,Papelaria Origami,PAPELARIA ORIGAMI,Compras,Compras,456.45,1,0,0,0,à vista,0,0,Gerador sintético
+151,2025-06,fechada,2025-06-01,2025-04-27,Cinema Lume,CINEMA LUME,Lazer,Lazer,40.33,1,0,0,0,à vista,0,0,Gerador sintético
+152,2025-06,fechada,2025-06-01,2025-04-28,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,355.69,1,0,0,0,à vista,0,0,Gerador sintético
+153,2025-06,fechada,2025-06-01,2025-04-28,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,283.05,1,0,0,0,à vista,0,0,Gerador sintético
+154,2025-06,fechada,2025-06-01,2025-05-02,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,50.28,1,0,0,0,à vista,0,0,Gerador sintético
+155,2025-06,fechada,2025-06-01,2025-05-02,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,192.19,1,0,0,0,à vista,0,0,Gerador sintético
+156,2025-06,fechada,2025-06-01,2025-05-04,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,162.09,1,0,0,0,à vista,0,0,Gerador sintético
+157,2025-06,fechada,2025-06-01,2025-05-04,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,15.89,1,0,0,0,à vista,0,0,Gerador sintético
+158,2025-06,fechada,2025-06-01,2025-05-06,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,15.89,1,0,0,0,à vista,0,0,Gerador sintético
+159,2025-06,fechada,2025-06-01,2025-05-06,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,59.90,1,0,0,0,à vista,0,0,Gerador sintético
+160,2025-06,fechada,2025-06-01,2025-05-07,Passagens Vetor Demo,PASSAGENS VETOR DEMO,Viagem,Viagem,683.04,1,0,0,0,à vista,0,0,Gerador sintético
+161,2025-06,fechada,2025-06-01,2025-05-09,Pet AuMigo,PET AUMIGO,Pet,Pet,77.04,1,0,0,0,à vista,0,0,Gerador sintético
+162,2025-06,fechada,2025-06-01,2025-05-09,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,28.19,1,0,0,0,à vista,0,0,Gerador sintético
+163,2025-06,fechada,2025-06-01,2025-05-12,Cinema Lume,CINEMA LUME,Lazer,Lazer,81.22,1,0,0,0,à vista,0,0,Gerador sintético
+164,2025-06,fechada,2025-06-01,2025-05-14,Casa Ninho,CASA NINHO,Compras,Compras,254.47,1,0,0,0,à vista,0,0,Gerador sintético
+165,2025-06,fechada,2025-06-01,2025-05-14,Oficina Rota Livre,OFICINA ROTA LIVRE 01/06,Transporte,Transporte,250.00,1,0,0,1,parcelado,1,6,Gerador sintético
+166,2025-06,fechada,2025-06-01,2025-05-15,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,79.24,1,0,0,0,à vista,0,0,Gerador sintético
+167,2025-06,fechada,2025-06-01,2025-05-16,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,17.85,1,0,0,0,à vista,0,0,Gerador sintético
+168,2025-06,fechada,2025-06-01,2025-05-17,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,257.61,1,0,0,0,à vista,0,0,Gerador sintético
+169,2025-06,fechada,2025-06-01,2025-05-18,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,193.10,1,0,0,0,à vista,0,0,Gerador sintético
+170,2025-06,fechada,2025-06-01,2025-05-20,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,142.37,1,0,0,0,à vista,0,0,Gerador sintético
+171,2025-06,fechada,2025-06-01,2025-05-20,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,32.75,1,0,0,0,à vista,0,0,Gerador sintético
+172,2025-06,fechada,2025-06-01,2025-05-20,Música em Nuvem Demo,MÚSICA EM NUVEM DEMO,Assinaturas,Assinaturas,19.90,1,0,0,0,à vista,0,0,Gerador sintético
+173,2025-06,fechada,2025-06-01,2025-05-22,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,23.09,1,0,0,0,à vista,0,0,Gerador sintético
+174,2025-06,fechada,2025-06-01,2025-05-23,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,40.78,1,0,0,0,à vista,0,0,Gerador sintético
+175,2025-06,fechada,2025-06-01,2025-05-23,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,291.17,1,0,0,0,à vista,0,0,Gerador sintético
+176,2025-06,fechada,2025-06-01,2025-05-24,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,287.83,1,0,0,0,à vista,0,0,Gerador sintético
+177,2025-06,fechada,2025-06-01,2025-05-25,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,16.77,1,0,0,0,à vista,0,0,Gerador sintético
+178,2025-06,fechada,2025-06-01,2025-06-10,Pagamento de fatura,PAGAMENTO FATURA 2025-05,Pagamento,Pagamento,-4298.01,0,1,0,0,pagamento,0,0,Gerador sintético
+179,2025-07,fechada,2025-07-01,2025-01-12,Loja Vetor,LOJA VETOR 06/10,Compras,Compras,219.90,1,0,0,1,parcelado,6,10,Gerador sintético
+180,2025-07,fechada,2025-07-01,2025-02-08,Casa Ninho,CASA NINHO 05/06,Casa,Casa,220.00,1,0,0,1,parcelado,5,6,Gerador sintético
+181,2025-07,fechada,2025-07-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 04/12,Educação,Educação,230.00,1,0,0,1,parcelado,4,12,Gerador sintético
+182,2025-07,fechada,2025-07-01,2025-04-09,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO 03/08,Viagem,Viagem,397.50,1,0,0,1,parcelado,3,8,Gerador sintético
+183,2025-07,fechada,2025-07-01,2025-05-14,Oficina Rota Livre,OFICINA ROTA LIVRE 02/06,Transporte,Transporte,250.00,1,0,0,1,parcelado,2,6,Gerador sintético
+184,2025-07,fechada,2025-07-01,2025-05-26,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,48.44,1,0,0,0,à vista,0,0,Gerador sintético
+185,2025-07,fechada,2025-07-01,2025-05-27,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,70.15,1,0,0,0,à vista,0,0,Gerador sintético
+186,2025-07,fechada,2025-07-01,2025-05-27,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,163.99,1,0,0,0,à vista,0,0,Gerador sintético
+187,2025-07,fechada,2025-07-01,2025-05-27,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,230.00,1,0,0,0,à vista,0,0,Gerador sintético
+188,2025-07,fechada,2025-07-01,2025-05-27,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,202.16,1,0,0,0,à vista,0,0,Gerador sintético
+189,2025-07,fechada,2025-07-01,2025-05-28,Pet AuMigo,PET AUMIGO,Pet,Pet,79.00,1,0,0,0,à vista,0,0,Gerador sintético
+190,2025-07,fechada,2025-07-01,2025-06-01,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,103.85,1,0,0,0,à vista,0,0,Gerador sintético
+191,2025-07,fechada,2025-07-01,2025-06-06,Armazenamento Seguro Demo,ARMAZENAMENTO SEGURO DEMO,Assinaturas,Assinaturas,49.90,1,0,0,0,à vista,0,0,Gerador sintético
+192,2025-07,fechada,2025-07-01,2025-06-07,Loja Vetor,LOJA VETOR,Compras,Compras,407.08,1,0,0,0,à vista,0,0,Gerador sintético
+193,2025-07,fechada,2025-07-01,2025-06-08,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,46.57,1,0,0,0,à vista,0,0,Gerador sintético
+194,2025-07,fechada,2025-07-01,2025-06-08,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,25.06,1,0,0,0,à vista,0,0,Gerador sintético
+195,2025-07,fechada,2025-07-01,2025-06-08,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,46.53,1,0,0,0,à vista,0,0,Gerador sintético
+196,2025-07,fechada,2025-07-01,2025-06-09,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,16.38,1,0,0,0,à vista,0,0,Gerador sintético
+197,2025-07,fechada,2025-07-01,2025-06-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO 01/09,Saúde,Saúde,230.00,1,0,0,1,parcelado,1,9,Gerador sintético
+198,2025-07,fechada,2025-07-01,2025-06-14,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,148.71,1,0,0,0,à vista,0,0,Gerador sintético
+199,2025-07,fechada,2025-07-01,2025-06-14,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,66.27,1,0,0,0,à vista,0,0,Gerador sintético
+200,2025-07,fechada,2025-07-01,2025-06-15,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,19.90,1,0,0,0,à vista,0,0,Gerador sintético
+201,2025-07,fechada,2025-07-01,2025-06-16,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,119.43,1,0,0,0,à vista,0,0,Gerador sintético
+202,2025-07,fechada,2025-07-01,2025-06-16,Farmácia Vida Clara,FARMÁCIA VIDA CLARA,Saúde,Saúde,287.83,1,0,0,0,à vista,0,0,Gerador sintético
+203,2025-07,fechada,2025-07-01,2025-06-16,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,33.07,1,0,0,0,à vista,0,0,Gerador sintético
+204,2025-07,fechada,2025-07-01,2025-06-19,Hotel Serra Azul Demo,ESTORNO HOTEL SERRA AZUL DEMO,Viagem,Viagem,-240.00,1,0,1,0,à vista,0,0,Gerador sintético
+205,2025-07,fechada,2025-07-01,2025-06-20,Pet AuMigo,PET AUMIGO,Pet,Pet,55.04,1,0,0,0,à vista,0,0,Gerador sintético
+206,2025-07,fechada,2025-07-01,2025-06-20,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,157.89,1,0,0,0,à vista,0,0,Gerador sintético
+207,2025-07,fechada,2025-07-01,2025-06-21,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,351.27,1,0,0,0,à vista,0,0,Gerador sintético
+208,2025-07,fechada,2025-07-01,2025-06-21,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,24.98,1,0,0,0,à vista,0,0,Gerador sintético
+209,2025-07,fechada,2025-07-01,2025-06-22,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,14.19,1,0,0,0,à vista,0,0,Gerador sintético
+210,2025-07,fechada,2025-07-01,2025-06-24,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,279.24,1,0,0,0,à vista,0,0,Gerador sintético
+211,2025-07,fechada,2025-07-01,2025-06-25,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,15.26,1,0,0,0,à vista,0,0,Gerador sintético
+212,2025-07,fechada,2025-07-01,2025-06-25,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,284.00,1,0,0,0,à vista,0,0,Gerador sintético
+213,2025-07,fechada,2025-07-01,2025-07-10,Pagamento de fatura,PAGAMENTO FATURA 2025-06,Pagamento,Pagamento,-5822.68,0,1,0,0,pagamento,0,0,Gerador sintético
+214,2025-08,fechada,2025-08-01,2025-01-12,Loja Vetor,LOJA VETOR 07/10,Compras,Compras,219.90,1,0,0,1,parcelado,7,10,Gerador sintético
+215,2025-08,fechada,2025-08-01,2025-02-08,Casa Ninho,CASA NINHO 06/06,Casa,Casa,220.00,1,0,0,1,parcelado,6,6,Gerador sintético
+216,2025-08,fechada,2025-08-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 05/12,Educação,Educação,230.00,1,0,0,1,parcelado,5,12,Gerador sintético
+217,2025-08,fechada,2025-08-01,2025-04-09,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO 04/08,Viagem,Viagem,397.50,1,0,0,1,parcelado,4,8,Gerador sintético
+218,2025-08,fechada,2025-08-01,2025-05-14,Oficina Rota Livre,OFICINA ROTA LIVRE 03/06,Transporte,Transporte,250.00,1,0,0,1,parcelado,3,6,Gerador sintético
+219,2025-08,fechada,2025-08-01,2025-06-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO 02/09,Saúde,Saúde,230.00,1,0,0,1,parcelado,2,9,Gerador sintético
+220,2025-08,fechada,2025-08-01,2025-06-26,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,224.73,1,0,0,0,à vista,0,0,Gerador sintético
+221,2025-08,fechada,2025-08-01,2025-06-27,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,20.10,1,0,0,0,à vista,0,0,Gerador sintético
+222,2025-08,fechada,2025-08-01,2025-06-27,Papelaria Origami,PAPELARIA ORIGAMI,Compras,Compras,505.12,1,0,0,0,à vista,0,0,Gerador sintético
+223,2025-08,fechada,2025-08-01,2025-06-27,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,240.42,1,0,0,0,à vista,0,0,Gerador sintético
+224,2025-08,fechada,2025-08-01,2025-06-27,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,112.31,1,0,0,0,à vista,0,0,Gerador sintético
+225,2025-08,fechada,2025-08-01,2025-06-28,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,271.22,1,0,0,0,à vista,0,0,Gerador sintético
+226,2025-08,fechada,2025-08-01,2025-07-01,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,179.88,1,0,0,0,à vista,0,0,Gerador sintético
+227,2025-08,fechada,2025-08-01,2025-07-02,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,44.74,1,0,0,0,à vista,0,0,Gerador sintético
+228,2025-08,fechada,2025-08-01,2025-07-02,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,69.88,1,0,0,0,à vista,0,0,Gerador sintético
+229,2025-08,fechada,2025-08-01,2025-07-03,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,24.20,1,0,0,0,à vista,0,0,Gerador sintético
+230,2025-08,fechada,2025-08-01,2025-07-04,Loja Vetor,LOJA VETOR,Compras,Compras,377.14,1,0,0,0,à vista,0,0,Gerador sintético
+231,2025-08,fechada,2025-08-01,2025-07-09,Papelaria Origami,PAPELARIA ORIGAMI,Compras,Compras,30.45,1,0,0,0,à vista,0,0,Gerador sintético
+232,2025-08,fechada,2025-08-01,2025-07-09,Livraria Atlântico Demo,LIVRARIA ATLÂNTICO DEMO INTERNACIONAL,Viagem,Viagem,232.73,1,0,0,0,à vista,0,0,Gerador sintético
+233,2025-08,fechada,2025-08-01,2025-07-10,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,64.13,1,0,0,0,à vista,0,0,Gerador sintético
+234,2025-08,fechada,2025-08-01,2025-07-12,Casa Ninho,CASA NINHO,Compras,Compras,155.55,1,0,0,0,à vista,0,0,Gerador sintético
+235,2025-08,fechada,2025-08-01,2025-07-13,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,81.47,1,0,0,0,à vista,0,0,Gerador sintético
+236,2025-08,fechada,2025-08-01,2025-07-13,Ferragens Ponte Alta,FERRAGENS PONTE ALTA,Casa,Casa,228.93,1,0,0,0,à vista,0,0,Gerador sintético
+237,2025-08,fechada,2025-08-01,2025-07-15,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,24.90,1,0,0,0,à vista,0,0,Gerador sintético
+238,2025-08,fechada,2025-08-01,2025-07-18,Cinema Lume,CINEMA LUME,Lazer,Lazer,19.70,1,0,0,0,à vista,0,0,Gerador sintético
+239,2025-08,fechada,2025-08-01,2025-07-19,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,228.49,1,0,0,0,à vista,0,0,Gerador sintético
+240,2025-08,fechada,2025-08-01,2025-07-20,Pet AuMigo,PET AUMIGO,Pet,Pet,68.84,1,0,0,0,à vista,0,0,Gerador sintético
+241,2025-08,fechada,2025-08-01,2025-07-20,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,86.77,1,0,0,0,à vista,0,0,Gerador sintético
+242,2025-08,fechada,2025-08-01,2025-07-20,Cinema Lume,CINEMA LUME,Lazer,Lazer,165.52,1,0,0,0,à vista,0,0,Gerador sintético
+243,2025-08,fechada,2025-08-01,2025-07-20,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,49.90,1,0,0,0,à vista,0,0,Gerador sintético
+244,2025-08,fechada,2025-08-01,2025-07-23,Ferragens Ponte Alta,FERRAGENS PONTE ALTA,Casa,Casa,26.39,1,0,0,0,à vista,0,0,Gerador sintético
+245,2025-08,fechada,2025-08-01,2025-07-24,Pet AuMigo,PET AUMIGO,Pet,Pet,221.03,1,0,0,0,à vista,0,0,Gerador sintético
+246,2025-08,fechada,2025-08-01,2025-07-25,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,325.92,1,0,0,0,à vista,0,0,Gerador sintético
+247,2025-08,fechada,2025-08-01,2025-07-25,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,239.77,1,0,0,0,à vista,0,0,Gerador sintético
+248,2025-08,fechada,2025-08-01,2025-07-25,Casa Ninho,CASA NINHO,Compras,Compras,395.27,1,0,0,0,à vista,0,0,Gerador sintético
+249,2025-08,fechada,2025-08-01,2025-07-25,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,71.21,1,0,0,0,à vista,0,0,Gerador sintético
+250,2025-08,fechada,2025-08-01,2025-08-10,Pagamento de fatura,PAGAMENTO FATURA 2025-07,Pagamento,Pagamento,-4653.59,0,1,0,0,pagamento,0,0,Gerador sintético
+251,2025-09,fechada,2025-09-01,2025-01-12,Loja Vetor,LOJA VETOR 08/10,Compras,Compras,219.90,1,0,0,1,parcelado,8,10,Gerador sintético
+252,2025-09,fechada,2025-09-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 06/12,Educação,Educação,230.00,1,0,0,1,parcelado,6,12,Gerador sintético
+253,2025-09,fechada,2025-09-01,2025-04-09,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO 05/08,Viagem,Viagem,397.50,1,0,0,1,parcelado,5,8,Gerador sintético
+254,2025-09,fechada,2025-09-01,2025-05-14,Oficina Rota Livre,OFICINA ROTA LIVRE 04/06,Transporte,Transporte,250.00,1,0,0,1,parcelado,4,6,Gerador sintético
+255,2025-09,fechada,2025-09-01,2025-06-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO 03/09,Saúde,Saúde,230.00,1,0,0,1,parcelado,3,9,Gerador sintético
+256,2025-09,fechada,2025-09-01,2025-07-26,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,228.36,1,0,0,0,à vista,0,0,Gerador sintético
+257,2025-09,fechada,2025-09-01,2025-07-26,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,45.89,1,0,0,0,à vista,0,0,Gerador sintético
+258,2025-09,fechada,2025-09-01,2025-07-27,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,107.82,1,0,0,0,à vista,0,0,Gerador sintético
+259,2025-09,fechada,2025-09-01,2025-07-27,Loja Vetor,LOJA VETOR,Compras,Compras,468.67,1,0,0,0,à vista,0,0,Gerador sintético
+260,2025-09,fechada,2025-09-01,2025-07-28,Loja Vetor,LOJA VETOR,Compras,Compras,331.55,1,0,0,0,à vista,0,0,Gerador sintético
+261,2025-09,fechada,2025-09-01,2025-07-28,Papelaria Origami,PAPELARIA ORIGAMI,Compras,Compras,215.47,1,0,0,0,à vista,0,0,Gerador sintético
+262,2025-09,fechada,2025-09-01,2025-08-01,Veterinária Campo Verde Demo,VETERINÁRIA CAMPO VERDE DEMO,Pet,Pet,30.09,1,0,0,0,à vista,0,0,Gerador sintético
+263,2025-09,fechada,2025-09-01,2025-08-01,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,285.31,1,0,0,0,à vista,0,0,Gerador sintético
+264,2025-09,fechada,2025-09-01,2025-08-03,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,181.12,1,0,0,0,à vista,0,0,Gerador sintético
+265,2025-09,fechada,2025-09-01,2025-08-03,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,28.13,1,0,0,0,à vista,0,0,Gerador sintético
+266,2025-09,fechada,2025-09-01,2025-08-04,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,13.07,1,0,0,0,à vista,0,0,Gerador sintético
+267,2025-09,fechada,2025-09-01,2025-08-07,Pet AuMigo,PET AUMIGO,Pet,Pet,87.02,1,0,0,0,à vista,0,0,Gerador sintético
+268,2025-09,fechada,2025-09-01,2025-08-07,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,23.59,1,0,0,0,à vista,0,0,Gerador sintético
+269,2025-09,fechada,2025-09-01,2025-08-09,Casa Ninho,CASA NINHO,Compras,Compras,407.41,1,0,0,0,à vista,0,0,Gerador sintético
+270,2025-09,fechada,2025-09-01,2025-08-09,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,278.23,1,0,0,0,à vista,0,0,Gerador sintético
+271,2025-09,fechada,2025-09-01,2025-08-11,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,204.74,1,0,0,0,à vista,0,0,Gerador sintético
+272,2025-09,fechada,2025-09-01,2025-08-11,Loja Vetor,LOJA VETOR,Compras,Compras,52.02,1,0,0,0,à vista,0,0,Gerador sintético
+273,2025-09,fechada,2025-09-01,2025-08-13,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,192.85,1,0,0,0,à vista,0,0,Gerador sintético
+274,2025-09,fechada,2025-09-01,2025-08-13,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,28.08,1,0,0,0,à vista,0,0,Gerador sintético
+275,2025-09,fechada,2025-09-01,2025-08-13,Ferragens Ponte Alta,FERRAGENS PONTE ALTA,Casa,Casa,206.83,1,0,0,0,à vista,0,0,Gerador sintético
+276,2025-09,fechada,2025-09-01,2025-08-15,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,24.80,1,0,0,0,à vista,0,0,Gerador sintético
+277,2025-09,fechada,2025-09-01,2025-08-17,Loja Vetor,LOJA VETOR 01/10,Compras,Compras,249.90,1,0,0,1,parcelado,1,10,Gerador sintético
+278,2025-09,fechada,2025-09-01,2025-08-18,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,79.48,1,0,0,0,à vista,0,0,Gerador sintético
+279,2025-09,fechada,2025-09-01,2025-08-18,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,82.64,1,0,0,0,à vista,0,0,Gerador sintético
+280,2025-09,fechada,2025-09-01,2025-08-20,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,266.96,1,0,0,0,à vista,0,0,Gerador sintético
+281,2025-09,fechada,2025-09-01,2025-08-20,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,49.90,1,0,0,0,à vista,0,0,Gerador sintético
+282,2025-09,fechada,2025-09-01,2025-08-22,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,15.48,1,0,0,0,à vista,0,0,Gerador sintético
+283,2025-09,fechada,2025-09-01,2025-08-23,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,31.42,1,0,0,0,à vista,0,0,Gerador sintético
+284,2025-09,fechada,2025-09-01,2025-08-24,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,14.74,1,0,0,0,à vista,0,0,Gerador sintético
+285,2025-09,fechada,2025-09-01,2025-08-25,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,139.48,1,0,0,0,à vista,0,0,Gerador sintético
+286,2025-09,fechada,2025-09-01,2025-09-10,Pagamento de fatura,PAGAMENTO FATURA 2025-08,Pagamento,Pagamento,-6334.11,0,1,0,0,pagamento,0,0,Gerador sintético
+287,2025-10,fechada,2025-10-01,2025-01-12,Loja Vetor,LOJA VETOR 09/10,Compras,Compras,219.90,1,0,0,1,parcelado,9,10,Gerador sintético
+288,2025-10,fechada,2025-10-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 07/12,Educação,Educação,230.00,1,0,0,1,parcelado,7,12,Gerador sintético
+289,2025-10,fechada,2025-10-01,2025-04-09,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO 06/08,Viagem,Viagem,397.50,1,0,0,1,parcelado,6,8,Gerador sintético
+290,2025-10,fechada,2025-10-01,2025-05-14,Oficina Rota Livre,OFICINA ROTA LIVRE 05/06,Transporte,Transporte,250.00,1,0,0,1,parcelado,5,6,Gerador sintético
+291,2025-10,fechada,2025-10-01,2025-06-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO 04/09,Saúde,Saúde,230.00,1,0,0,1,parcelado,4,9,Gerador sintético
+292,2025-10,fechada,2025-10-01,2025-08-17,Loja Vetor,LOJA VETOR 02/10,Compras,Compras,249.90,1,0,0,1,parcelado,2,10,Gerador sintético
+293,2025-10,fechada,2025-10-01,2025-08-26,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,17.94,1,0,0,0,à vista,0,0,Gerador sintético
+294,2025-10,fechada,2025-10-01,2025-08-27,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,115.21,1,0,0,0,à vista,0,0,Gerador sintético
+295,2025-10,fechada,2025-10-01,2025-08-27,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,15.47,1,0,0,0,à vista,0,0,Gerador sintético
+296,2025-10,fechada,2025-10-01,2025-08-28,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,17.45,1,0,0,0,à vista,0,0,Gerador sintético
+297,2025-10,fechada,2025-10-01,2025-08-28,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,122.09,1,0,0,0,à vista,0,0,Gerador sintético
+298,2025-10,fechada,2025-10-01,2025-08-28,Utilidades Lar Demo,UTILIDADES LAR DEMO,Casa,Casa,281.80,1,0,0,0,à vista,0,0,Gerador sintético
+299,2025-10,fechada,2025-10-01,2025-09-01,Passagens Vetor Demo,PASSAGENS VETOR DEMO,Viagem,Viagem,193.95,1,0,0,0,à vista,0,0,Gerador sintético
+300,2025-10,fechada,2025-10-01,2025-09-01,Loja Vetor,LOJA VETOR,Compras,Compras,106.39,1,0,0,0,à vista,0,0,Gerador sintético
+301,2025-10,fechada,2025-10-01,2025-09-01,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,37.79,1,0,0,0,à vista,0,0,Gerador sintético
+302,2025-10,fechada,2025-10-01,2025-09-03,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,120.27,1,0,0,0,à vista,0,0,Gerador sintético
+303,2025-10,fechada,2025-10-01,2025-09-03,Loja Vetor,LOJA VETOR,Compras,Compras,69.90,1,0,0,0,à vista,0,0,Gerador sintético
+304,2025-10,fechada,2025-10-01,2025-09-06,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,34.90,1,0,0,0,à vista,0,0,Gerador sintético
+305,2025-10,fechada,2025-10-01,2025-09-08,Farmácia Vida Clara,FARMÁCIA VIDA CLARA,Saúde,Saúde,21.62,1,0,0,0,à vista,0,0,Gerador sintético
+306,2025-10,fechada,2025-10-01,2025-09-08,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,20.33,1,0,0,0,à vista,0,0,Gerador sintético
+307,2025-10,fechada,2025-10-01,2025-09-10,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,97.54,1,0,0,0,à vista,0,0,Gerador sintético
+308,2025-10,fechada,2025-10-01,2025-09-11,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,98.26,1,0,0,0,à vista,0,0,Gerador sintético
+309,2025-10,fechada,2025-10-01,2025-09-11,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,235.58,1,0,0,0,à vista,0,0,Gerador sintético
+310,2025-10,fechada,2025-10-01,2025-09-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,75.90,1,0,0,0,à vista,0,0,Gerador sintético
+311,2025-10,fechada,2025-10-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 01/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,1,10,Gerador sintético
+312,2025-10,fechada,2025-10-01,2025-09-15,Música em Nuvem Demo,MÚSICA EM NUVEM DEMO,Assinaturas,Assinaturas,34.90,1,0,0,0,à vista,0,0,Gerador sintético
+313,2025-10,fechada,2025-10-01,2025-09-15,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,89.90,1,0,0,0,à vista,0,0,Gerador sintético
+314,2025-10,fechada,2025-10-01,2025-09-15,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,94.69,1,0,0,0,à vista,0,0,Gerador sintético
+315,2025-10,fechada,2025-10-01,2025-09-15,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,46.75,1,0,0,0,à vista,0,0,Gerador sintético
+316,2025-10,fechada,2025-10-01,2025-09-16,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,102.40,1,0,0,0,à vista,0,0,Gerador sintético
+317,2025-10,fechada,2025-10-01,2025-09-21,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,30.88,1,0,0,0,à vista,0,0,Gerador sintético
+318,2025-10,fechada,2025-10-01,2025-09-23,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,160.88,1,0,0,0,à vista,0,0,Gerador sintético
+319,2025-10,fechada,2025-10-01,2025-09-24,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,113.21,1,0,0,0,à vista,0,0,Gerador sintético
+320,2025-10,fechada,2025-10-01,2025-09-24,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,18.30,1,0,0,0,à vista,0,0,Gerador sintético
+321,2025-10,fechada,2025-10-01,2025-09-25,Farmácia Vida Clara,ESTORNO FARMÁCIA VIDA CLARA,Saúde,Saúde,-58.40,1,0,1,0,à vista,0,0,Gerador sintético
+322,2025-10,fechada,2025-10-01,2025-10-10,Pagamento de fatura,PAGAMENTO FATURA 2025-09,Pagamento,Pagamento,-5698.45,0,1,0,0,pagamento,0,0,Gerador sintético
+323,2025-11,fechada,2025-11-01,2025-01-12,Loja Vetor,LOJA VETOR 10/10,Compras,Compras,219.90,1,0,0,1,parcelado,10,10,Gerador sintético
+324,2025-11,fechada,2025-11-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 08/12,Educação,Educação,230.00,1,0,0,1,parcelado,8,12,Gerador sintético
+325,2025-11,fechada,2025-11-01,2025-04-09,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO 07/08,Viagem,Viagem,397.50,1,0,0,1,parcelado,7,8,Gerador sintético
+326,2025-11,fechada,2025-11-01,2025-05-14,Oficina Rota Livre,OFICINA ROTA LIVRE 06/06,Transporte,Transporte,250.00,1,0,0,1,parcelado,6,6,Gerador sintético
+327,2025-11,fechada,2025-11-01,2025-06-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO 05/09,Saúde,Saúde,230.00,1,0,0,1,parcelado,5,9,Gerador sintético
+328,2025-11,fechada,2025-11-01,2025-08-17,Loja Vetor,LOJA VETOR 03/10,Compras,Compras,249.90,1,0,0,1,parcelado,3,10,Gerador sintético
+329,2025-11,fechada,2025-11-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 02/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,2,10,Gerador sintético
+330,2025-11,fechada,2025-11-01,2025-09-26,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,221.20,1,0,0,0,à vista,0,0,Gerador sintético
+331,2025-11,fechada,2025-11-01,2025-09-26,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,173.49,1,0,0,0,à vista,0,0,Gerador sintético
+332,2025-11,fechada,2025-11-01,2025-09-27,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,17.52,1,0,0,0,à vista,0,0,Gerador sintético
+333,2025-11,fechada,2025-11-01,2025-09-28,Farmácia Vida Clara,FARMÁCIA VIDA CLARA,Saúde,Saúde,27.44,1,0,0,0,à vista,0,0,Gerador sintético
+334,2025-11,fechada,2025-11-01,2025-10-02,Cinema Lume,CINEMA LUME,Lazer,Lazer,156.62,1,0,0,0,à vista,0,0,Gerador sintético
+335,2025-11,fechada,2025-11-01,2025-10-05,Veterinária Campo Verde Demo,VETERINÁRIA CAMPO VERDE DEMO,Pet,Pet,75.47,1,0,0,0,à vista,0,0,Gerador sintético
+336,2025-11,fechada,2025-11-01,2025-10-05,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,322.60,1,0,0,0,à vista,0,0,Gerador sintético
+337,2025-11,fechada,2025-11-01,2025-10-06,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,47.62,1,0,0,0,à vista,0,0,Gerador sintético
+338,2025-11,fechada,2025-11-01,2025-10-11,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,43.79,1,0,0,0,à vista,0,0,Gerador sintético
+339,2025-11,fechada,2025-11-01,2025-10-11,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,250.55,1,0,0,0,à vista,0,0,Gerador sintético
+340,2025-11,fechada,2025-11-01,2025-10-12,Casa Ninho,CASA NINHO,Compras,Compras,247.32,1,0,0,0,à vista,0,0,Gerador sintético
+341,2025-11,fechada,2025-11-01,2025-10-14,Bistrô Jardim Demo,BISTRÔ JARDIM DEMO INTERNACIONAL,Viagem,Viagem,206.67,1,0,0,0,à vista,0,0,Gerador sintético
+342,2025-11,fechada,2025-11-01,2025-10-15,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,118.73,1,0,0,0,à vista,0,0,Gerador sintético
+343,2025-11,fechada,2025-11-01,2025-10-15,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,256.91,1,0,0,0,à vista,0,0,Gerador sintético
+344,2025-11,fechada,2025-11-01,2025-10-17,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,98.54,1,0,0,0,à vista,0,0,Gerador sintético
+345,2025-11,fechada,2025-11-01,2025-10-18,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,17.02,1,0,0,0,à vista,0,0,Gerador sintético
+346,2025-11,fechada,2025-11-01,2025-10-18,Casa Ninho,CASA NINHO 01/08,Casa,Casa,210.00,1,0,0,1,parcelado,1,8,Gerador sintético
+347,2025-11,fechada,2025-11-01,2025-10-22,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,214.67,1,0,0,0,à vista,0,0,Gerador sintético
+348,2025-11,fechada,2025-11-01,2025-10-22,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,281.83,1,0,0,0,à vista,0,0,Gerador sintético
+349,2025-11,fechada,2025-11-01,2025-10-25,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,21.32,1,0,0,0,à vista,0,0,Gerador sintético
+350,2025-11,fechada,2025-11-01,2025-10-25,Papelaria Origami,PAPELARIA ORIGAMI,Compras,Compras,203.85,1,0,0,0,à vista,0,0,Gerador sintético
+351,2025-11,fechada,2025-11-01,2025-11-10,Pagamento de fatura,PAGAMENTO FATURA 2025-10,Pagamento,Pagamento,-4187.20,0,1,0,0,pagamento,0,0,Gerador sintético
+352,2025-12,fechada,2025-12-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 09/12,Educação,Educação,230.00,1,0,0,1,parcelado,9,12,Gerador sintético
+353,2025-12,fechada,2025-12-01,2025-04-09,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO 08/08,Viagem,Viagem,397.50,1,0,0,1,parcelado,8,8,Gerador sintético
+354,2025-12,fechada,2025-12-01,2025-06-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO 06/09,Saúde,Saúde,230.00,1,0,0,1,parcelado,6,9,Gerador sintético
+355,2025-12,fechada,2025-12-01,2025-08-17,Loja Vetor,LOJA VETOR 04/10,Compras,Compras,249.90,1,0,0,1,parcelado,4,10,Gerador sintético
+356,2025-12,fechada,2025-12-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 03/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,3,10,Gerador sintético
+357,2025-12,fechada,2025-12-01,2025-10-18,Casa Ninho,CASA NINHO 02/08,Casa,Casa,210.00,1,0,0,1,parcelado,2,8,Gerador sintético
+358,2025-12,fechada,2025-12-01,2025-10-26,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,46.79,1,0,0,0,à vista,0,0,Gerador sintético
+359,2025-12,fechada,2025-12-01,2025-10-26,Academia Pulso,ACADEMIA PULSO,Saúde,Saúde,201.06,1,0,0,0,à vista,0,0,Gerador sintético
+360,2025-12,fechada,2025-12-01,2025-10-27,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,18.86,1,0,0,0,à vista,0,0,Gerador sintético
+361,2025-12,fechada,2025-12-01,2025-10-27,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,15.52,1,0,0,0,à vista,0,0,Gerador sintético
+362,2025-12,fechada,2025-12-01,2025-10-27,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,334.23,1,0,0,0,à vista,0,0,Gerador sintético
+363,2025-12,fechada,2025-12-01,2025-10-28,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,144.06,1,0,0,0,à vista,0,0,Gerador sintético
+364,2025-12,fechada,2025-12-01,2025-10-28,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,147.61,1,0,0,0,à vista,0,0,Gerador sintético
+365,2025-12,fechada,2025-12-01,2025-11-01,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,122.14,1,0,0,0,à vista,0,0,Gerador sintético
+366,2025-12,fechada,2025-12-01,2025-11-03,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,142.72,1,0,0,0,à vista,0,0,Gerador sintético
+367,2025-12,fechada,2025-12-01,2025-11-05,Loja Vetor,LOJA VETOR,Compras,Compras,268.98,1,0,0,0,à vista,0,0,Gerador sintético
+368,2025-12,fechada,2025-12-01,2025-11-07,Escola Dados Abertos,ESCOLA DADOS ABERTOS 01/06,Educação,Educação,300.00,1,0,0,1,parcelado,1,6,Gerador sintético
+369,2025-12,fechada,2025-12-01,2025-11-08,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,101.81,1,0,0,0,à vista,0,0,Gerador sintético
+370,2025-12,fechada,2025-12-01,2025-11-09,Pet AuMigo,PET AUMIGO,Pet,Pet,41.50,1,0,0,0,à vista,0,0,Gerador sintético
+371,2025-12,fechada,2025-12-01,2025-11-09,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,21.93,1,0,0,0,à vista,0,0,Gerador sintético
+372,2025-12,fechada,2025-12-01,2025-11-09,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,44.66,1,0,0,0,à vista,0,0,Gerador sintético
+373,2025-12,fechada,2025-12-01,2025-11-10,Casa Ninho,CASA NINHO,Compras,Compras,33.82,1,0,0,0,à vista,0,0,Gerador sintético
+374,2025-12,fechada,2025-12-01,2025-11-12,Farmácia Vida Clara,FARMÁCIA VIDA CLARA,Saúde,Saúde,29.06,1,0,0,0,à vista,0,0,Gerador sintético
+375,2025-12,fechada,2025-12-01,2025-11-12,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,154.68,1,0,0,0,à vista,0,0,Gerador sintético
+376,2025-12,fechada,2025-12-01,2025-11-13,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,166.69,1,0,0,0,à vista,0,0,Gerador sintético
+377,2025-12,fechada,2025-12-01,2025-11-13,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,144.99,1,0,0,0,à vista,0,0,Gerador sintético
+378,2025-12,fechada,2025-12-01,2025-11-15,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,20.99,1,0,0,0,à vista,0,0,Gerador sintético
+379,2025-12,fechada,2025-12-01,2025-11-15,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,49.74,1,0,0,0,à vista,0,0,Gerador sintético
+380,2025-12,fechada,2025-12-01,2025-11-16,Cinema Lume,ESTORNO CINEMA LUME,Lazer,Lazer,-42.00,1,0,1,0,à vista,0,0,Gerador sintético
+381,2025-12,fechada,2025-12-01,2025-11-20,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,17.05,1,0,0,0,à vista,0,0,Gerador sintético
+382,2025-12,fechada,2025-12-01,2025-11-20,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,124.83,1,0,0,0,à vista,0,0,Gerador sintético
+383,2025-12,fechada,2025-12-01,2025-11-21,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,58.44,1,0,0,0,à vista,0,0,Gerador sintético
+384,2025-12,fechada,2025-12-01,2025-11-21,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,46.97,1,0,0,0,à vista,0,0,Gerador sintético
+385,2025-12,fechada,2025-12-01,2025-11-21,Pet AuMigo,PET AUMIGO,Pet,Pet,46.46,1,0,0,0,à vista,0,0,Gerador sintético
+386,2025-12,fechada,2025-12-01,2025-11-24,Casa Ninho,CASA NINHO,Compras,Compras,323.44,1,0,0,0,à vista,0,0,Gerador sintético
+387,2025-12,fechada,2025-12-01,2025-11-25,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,32.02,1,0,0,0,à vista,0,0,Gerador sintético
+388,2025-12,fechada,2025-12-01,2025-11-25,Loja Vetor,LOJA VETOR,Compras,Compras,549.50,1,0,0,0,à vista,0,0,Gerador sintético
+389,2025-12,fechada,2025-12-01,2025-12-10,Pagamento de fatura,PAGAMENTO FATURA 2025-11,Pagamento,Pagamento,-5084.46,0,1,0,0,pagamento,0,0,Gerador sintético
+390,2026-01,aberta,2026-01-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 10/12,Educação,Educação,230.00,1,0,0,1,parcelado,10,12,Gerador sintético
+391,2026-01,aberta,2026-01-01,2025-06-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO 07/09,Saúde,Saúde,230.00,1,0,0,1,parcelado,7,9,Gerador sintético
+392,2026-01,aberta,2026-01-01,2025-08-17,Loja Vetor,LOJA VETOR 05/10,Compras,Compras,249.90,1,0,0,1,parcelado,5,10,Gerador sintético
+393,2026-01,aberta,2026-01-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 04/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,4,10,Gerador sintético
+394,2026-01,aberta,2026-01-01,2025-10-18,Casa Ninho,CASA NINHO 03/08,Casa,Casa,210.00,1,0,0,1,parcelado,3,8,Gerador sintético
+395,2026-01,aberta,2026-01-01,2025-11-07,Escola Dados Abertos,ESCOLA DADOS ABERTOS 02/06,Educação,Educação,300.00,1,0,0,1,parcelado,2,6,Gerador sintético
+396,2026-01,aberta,2026-01-01,2025-11-26,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,101.48,1,0,0,0,à vista,0,0,Gerador sintético
+397,2026-01,aberta,2026-01-01,2025-11-27,Escola Dados Abertos,ESCOLA DADOS ABERTOS,Educação,Educação,41.65,1,0,0,0,à vista,0,0,Gerador sintético
+398,2026-01,aberta,2026-01-01,2025-11-27,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO,Viagem,Viagem,209.14,1,0,0,0,à vista,0,0,Gerador sintético
+399,2026-01,aberta,2026-01-01,2025-11-28,Veterinária Campo Verde Demo,VETERINÁRIA CAMPO VERDE DEMO,Pet,Pet,72.55,1,0,0,0,à vista,0,0,Gerador sintético
+400,2026-01,aberta,2026-01-01,2025-11-28,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,69.64,1,0,0,0,à vista,0,0,Gerador sintético
+401,2026-01,aberta,2026-01-01,2025-12-01,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,258.67,1,0,0,0,à vista,0,0,Gerador sintético
+402,2026-01,aberta,2026-01-01,2025-12-02,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,17.38,1,0,0,0,à vista,0,0,Gerador sintético
+403,2026-01,aberta,2026-01-01,2025-12-05,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,198.68,1,0,0,0,à vista,0,0,Gerador sintético
+404,2026-01,aberta,2026-01-01,2025-12-06,Loja Farol Demo,LOJA FAROL DEMO INTERNACIONAL,Viagem,Viagem,370.17,1,0,0,0,à vista,0,0,Gerador sintético
+405,2026-01,aberta,2026-01-01,2025-12-07,Escola Dados Abertos,ESCOLA DADOS ABERTOS,Educação,Educação,148.85,1,0,0,0,à vista,0,0,Gerador sintético
+406,2026-01,aberta,2026-01-01,2025-12-08,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO,Saúde,Saúde,54.95,1,0,0,0,à vista,0,0,Gerador sintético
+407,2026-01,aberta,2026-01-01,2025-12-12,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,21.02,1,0,0,0,à vista,0,0,Gerador sintético
+408,2026-01,aberta,2026-01-01,2025-12-14,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,124.42,1,0,0,0,à vista,0,0,Gerador sintético
+409,2026-01,aberta,2026-01-01,2025-12-15,Streaming Orbe,STREAMING ORBE,Assinaturas,Assinaturas,24.90,1,0,0,0,à vista,0,0,Gerador sintético
+410,2026-01,aberta,2026-01-01,2025-12-16,Posto Horizonte,POSTO HORIZONTE,Transporte,Transporte,175.15,1,0,0,0,à vista,0,0,Gerador sintético
+411,2026-01,aberta,2026-01-01,2025-12-16,Oficina Rota Livre,OFICINA ROTA LIVRE,Transporte,Transporte,236.99,1,0,0,0,à vista,0,0,Gerador sintético
+412,2026-01,aberta,2026-01-01,2025-12-16,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,300.88,1,0,0,0,à vista,0,0,Gerador sintético
+413,2026-01,aberta,2026-01-01,2025-12-18,Veterinária Campo Verde Demo,VETERINÁRIA CAMPO VERDE DEMO,Pet,Pet,152.07,1,0,0,0,à vista,0,0,Gerador sintético
+414,2026-01,aberta,2026-01-01,2025-12-19,Cursos Horizonte Demo,CURSOS HORIZONTE DEMO,Educação,Educação,99.17,1,0,0,0,à vista,0,0,Gerador sintético
+415,2026-01,aberta,2026-01-01,2025-12-20,Utilidades Lar Demo,UTILIDADES LAR DEMO,Casa,Casa,26.15,1,0,0,0,à vista,0,0,Gerador sintético
+416,2026-01,aberta,2026-01-01,2025-12-20,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,27.61,1,0,0,0,à vista,0,0,Gerador sintético
+417,2026-01,aberta,2026-01-01,2025-12-24,Veterinária Campo Verde Demo,VETERINÁRIA CAMPO VERDE DEMO,Pet,Pet,67.58,1,0,0,0,à vista,0,0,Gerador sintético
+418,2026-01,aberta,2026-01-01,2025-12-24,Mercado Aurora,MERCADO AURORA,Alimentação,Alimentação,264.45,1,0,0,0,à vista,0,0,Gerador sintético
+419,2026-01,aberta,2026-01-01,2025-12-24,Escola Dados Abertos,ESCOLA DADOS ABERTOS,Educação,Educação,222.39,1,0,0,0,à vista,0,0,Gerador sintético
+420,2026-01,aberta,2026-01-01,2025-12-24,Pet AuMigo,PET AUMIGO,Pet,Pet,244.13,1,0,0,0,à vista,0,0,Gerador sintético
+421,2026-01,aberta,2026-01-01,2025-12-24,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,179.28,1,0,0,0,à vista,0,0,Gerador sintético
+422,2026-01,aberta,2026-01-01,2025-12-25,Livraria Prisma,LIVRARIA PRISMA,Lazer,Lazer,20.14,1,0,0,0,à vista,0,0,Gerador sintético
+423,2026-01,aberta,2026-01-01,2025-12-25,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,66.44,1,0,0,0,à vista,0,0,Gerador sintético
+424,2026-01,aberta,2026-01-01,2026-01-10,Pagamento de fatura,PAGAMENTO FATURA 2025-12,Pagamento,Pagamento,-5319.95,0,1,0,0,pagamento,0,0,Gerador sintético
+425,2026-02,futura,2026-02-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 11/12,Educação,Educação,230.00,1,0,0,1,parcelado,11,12,Gerador sintético
+426,2026-02,futura,2026-02-01,2025-06-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO 08/09,Saúde,Saúde,230.00,1,0,0,1,parcelado,8,9,Gerador sintético
+427,2026-02,futura,2026-02-01,2025-08-17,Loja Vetor,LOJA VETOR 06/10,Compras,Compras,249.90,1,0,0,1,parcelado,6,10,Gerador sintético
+428,2026-02,futura,2026-02-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 05/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,5,10,Gerador sintético
+429,2026-02,futura,2026-02-01,2025-10-18,Casa Ninho,CASA NINHO 04/08,Casa,Casa,210.00,1,0,0,1,parcelado,4,8,Gerador sintético
+430,2026-02,futura,2026-02-01,2025-11-07,Escola Dados Abertos,ESCOLA DADOS ABERTOS 03/06,Educação,Educação,300.00,1,0,0,1,parcelado,3,6,Gerador sintético
+431,2026-02,futura,2026-02-01,2025-12-26,Teatro Avenida Demo,TEATRO AVENIDA DEMO,Lazer,Lazer,32.94,1,0,0,0,à vista,0,0,Gerador sintético
+432,2026-02,futura,2026-02-01,2025-12-26,Padaria Trigo & Sol,PADARIA TRIGO & SOL,Alimentação,Alimentação,162.00,1,0,0,0,à vista,0,0,Gerador sintético
+433,2026-02,futura,2026-02-01,2025-12-27,Mobilidade Urbana Demo,MOBILIDADE URBANA DEMO,Transporte,Transporte,40.59,1,0,0,0,à vista,0,0,Gerador sintético
+434,2026-02,futura,2026-02-01,2025-12-27,Hotel Serra Azul Demo,HOTEL SERRA AZUL DEMO,Viagem,Viagem,180.38,1,0,0,0,à vista,0,0,Gerador sintético
+435,2026-02,futura,2026-02-01,2025-12-27,Café Neblina,CAFÉ NEBLINA,Alimentação,Alimentação,186.14,1,0,0,0,à vista,0,0,Gerador sintético
+436,2026-02,futura,2026-02-01,2025-12-27,Restaurante Sabor da Serra,RESTAURANTE SABOR DA SERRA,Alimentação,Alimentação,299.64,1,0,0,0,à vista,0,0,Gerador sintético
+437,2026-02,futura,2026-02-01,2025-12-28,Passagens Vetor Demo,PASSAGENS VETOR DEMO,Viagem,Viagem,248.45,1,0,0,0,à vista,0,0,Gerador sintético
+438,2026-03,futura,2026-03-01,2025-03-16,Escola Dados Abertos,ESCOLA DADOS ABERTOS 12/12,Educação,Educação,230.00,1,0,0,1,parcelado,12,12,Gerador sintético
+439,2026-03,futura,2026-03-01,2025-06-11,Clínica Bem Viver Demo,CLÍNICA BEM VIVER DEMO 09/09,Saúde,Saúde,230.00,1,0,0,1,parcelado,9,9,Gerador sintético
+440,2026-03,futura,2026-03-01,2025-08-17,Loja Vetor,LOJA VETOR 07/10,Compras,Compras,249.90,1,0,0,1,parcelado,7,10,Gerador sintético
+441,2026-03,futura,2026-03-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 06/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,6,10,Gerador sintético
+442,2026-03,futura,2026-03-01,2025-10-18,Casa Ninho,CASA NINHO 05/08,Casa,Casa,210.00,1,0,0,1,parcelado,5,8,Gerador sintético
+443,2026-03,futura,2026-03-01,2025-11-07,Escola Dados Abertos,ESCOLA DADOS ABERTOS 04/06,Educação,Educação,300.00,1,0,0,1,parcelado,4,6,Gerador sintético
+444,2026-04,futura,2026-04-01,2025-08-17,Loja Vetor,LOJA VETOR 08/10,Compras,Compras,249.90,1,0,0,1,parcelado,8,10,Gerador sintético
+445,2026-04,futura,2026-04-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 07/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,7,10,Gerador sintético
+446,2026-04,futura,2026-04-01,2025-10-18,Casa Ninho,CASA NINHO 06/08,Casa,Casa,210.00,1,0,0,1,parcelado,6,8,Gerador sintético
+447,2026-04,futura,2026-04-01,2025-11-07,Escola Dados Abertos,ESCOLA DADOS ABERTOS 05/06,Educação,Educação,300.00,1,0,0,1,parcelado,5,6,Gerador sintético
+448,2026-05,futura,2026-05-01,2025-08-17,Loja Vetor,LOJA VETOR 09/10,Compras,Compras,249.90,1,0,0,1,parcelado,9,10,Gerador sintético
+449,2026-05,futura,2026-05-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 08/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,8,10,Gerador sintético
+450,2026-05,futura,2026-05-01,2025-10-18,Casa Ninho,CASA NINHO 07/08,Casa,Casa,210.00,1,0,0,1,parcelado,7,8,Gerador sintético
+451,2026-05,futura,2026-05-01,2025-11-07,Escola Dados Abertos,ESCOLA DADOS ABERTOS 06/06,Educação,Educação,300.00,1,0,0,1,parcelado,6,6,Gerador sintético
+452,2026-06,futura,2026-06-01,2025-08-17,Loja Vetor,LOJA VETOR 10/10,Compras,Compras,249.90,1,0,0,1,parcelado,10,10,Gerador sintético
+453,2026-06,futura,2026-06-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 09/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,9,10,Gerador sintético
+454,2026-06,futura,2026-06-01,2025-10-18,Casa Ninho,CASA NINHO 08/08,Casa,Casa,210.00,1,0,0,1,parcelado,8,8,Gerador sintético
+455,2026-07,futura,2026-07-01,2025-09-13,Passagens Vetor Demo,PASSAGENS VETOR DEMO 10/10,Viagem,Viagem,294.00,1,0,0,1,parcelado,10,10,Gerador sintético

@@ -1,0 +1,11 @@
+id,estabelecimento,categoria,valor_parcela,total_parcelas,ultima_parcela_vista,ultima_fatura,parcelas_restantes,valor_restante,compra_total_estimada,ativo,termina_em
+1,Loja Vetor,Compras,219.90,10,10,2026-02,0,0.00,2199.00,0,2025-11
+2,Casa Ninho,Casa,220.00,6,6,2026-02,0,0.00,1320.00,0,2025-08
+3,Escola Dados Abertos,Educação,230.00,12,11,2026-02,1,230.00,2760.00,1,2026-03
+4,Hotel Serra Azul Demo,Viagem,397.50,8,8,2026-02,0,0.00,3180.00,0,2025-12
+5,Oficina Rota Livre,Transporte,250.00,6,6,2026-02,0,0.00,1500.00,0,2025-11
+6,Clínica Bem Viver Demo,Saúde,230.00,9,8,2026-02,1,230.00,2070.00,1,2026-03
+7,Loja Vetor,Compras,249.90,10,6,2026-02,4,999.60,2499.00,1,2026-06
+8,Passagens Vetor Demo,Viagem,294.00,10,5,2026-02,5,1470.00,2940.00,1,2026-07
+9,Casa Ninho,Casa,210.00,8,4,2026-02,4,840.00,1680.00,1,2026-06
+10,Escola Dados Abertos,Educação,300.00,6,3,2026-02,3,900.00,1800.00,1,2026-05

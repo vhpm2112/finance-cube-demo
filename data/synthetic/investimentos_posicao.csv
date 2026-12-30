@@ -1,0 +1,6 @@
+id,ativo,produto,classe,instituicao,quantidade,preco_fechamento,valor_atualizado,data_posicao
+1,Tesouro Horizonte 2030 (fictício),Renda fixa fictícia,Renda fixa,Corretora Prisma Demo,18.2500,812.40,14826.30,2025-12-31
+2,Fundo Índice Aurora (fictício),Fundo de índice fictício,Fundos,Corretora Prisma Demo,420.0000,31.85,13377.00,2025-12-31
+3,ALFA11 (fictício),Fundo imobiliário fictício,FIIs,Corretora Prisma Demo,260.0000,92.30,23998.00,2025-12-31
+4,BETA3 (fictício),Ação fictícia,Ações,Corretora Prisma Demo,380.0000,27.45,10431.00,2025-12-31
+5,CDB Serra Azul (fictício),CDB fictício,Renda fixa,Banco Horizonte Demo,1.0000,9875.60,9875.60,2025-12-31
